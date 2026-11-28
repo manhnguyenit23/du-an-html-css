@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <style type="text/tailwindcss">
+        @theme {
+            --font-sans: "Urbanist", sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="bg-[#1A3129] w-full font-sans text-[#FFFFFF]">
+        <div
+            class="px-[162px] max-[1441px]:px-[80px] max-md:px-[16px] py-[14px] max-md:pt-[40px] md:pb-[14px] border-[#234338] border-b">
+            <div class="mx-auto">
+                <a href="#"
+                    class="relative flex justify-center items-center gap-[20px] max-[1441]:gap-[14px] bg-[#234338] px-[20px] py-[10px] border border-[#2C5446] rounded-[6px] w-full overflow-hidden text-[#FFFFFF] transition">
+                    <img src="./assets/images/scribble-pattern.svg" alt="scribble-pattern-left" aria-hidden="true"
+                        class="hidden md:block left-[40px] z-20 absolute w-[194.17px] h-[100px] object-contain pointer-events-none" />
+
+                    <div class="z-10 relative flex items-center gap-[6px]">
+                        <img src="./assets/images/cricket-ball.svg" alt="cricket-ball" aria-hidden="true"
+                            class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]" />
+                        <span
+                            class="font-sans font-medium text-[#FFFFFF] max-md:text-sm max-[1441px]:text-base text-lg leading-[100%] whitespace-nowrap">
+                            Join Our Personalized Nutrition Demo For Free
+                        </span>
+                    </div>
+
+                    <img src="./assets/icons/arrow-right.svg" alt="arrow-right" aria-hidden="true"
+                        class="z-10 relative w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]" />
+
+                    <img src="./assets/images/scribble-pattern.svg" alt="scribble-pattern-right" aria-hidden="true"
+                        class="hidden md:block right-[39.82px] z-20 absolute w-[194.17px] h-[100px] object-contain -scale-x-100 pointer-events-none" />
+                </a>
+            </div>
+        </div>
+
+        <div
+            class="flex justify-between items-center mx-auto px-[162px] max-[1441px]:px-[16px] max-[1441px]:px-[80px] max-md:px-[16px] py-[20px]">
+            <a href="./index.html" class="flex items-center gap-1">
+                <img src="./assets/images/logo.svg" alt="logo"
+                    class="w-[45px] max-[1441px]:w-[34px] h-[45px] max-[1441px]:h-[34px]">
+                <span class="font-sans font-semibold text-[#FFFFFF] text-base max-[1441px]:text-lg">
+                    Nutritionist
+                </span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-[40px] max-[1441px]:gap-[30px]">
+                <nav aria-label="Main Navigation"
+                    class="hidden md:flex items-center gap-[26px] max-[1441px]:gap-[20px] font-sans font-semibold max-[1441px]:text-sm text-lg leading-[150%]">
+                    <a href="./index.html" class="text-[#CBEA7B]">Home</a>
+                    <a href="./pages/about.html" class="text-[#FAFDF2] hover:text-[#CBEA7B] transition">About</a>
+                    <a href="./pages/team.html" class="text-[#FAFDF2] hover:text-[#CBEA7B] transition">Team</a>
+                    <a href="./pages/process.html" class="text-[#FAFDF2] hover:text-[#CBEA7B] transition">Process</a>
+                    <a href="./pages/pricing.html" class="text-[#FAFDF2] hover:text-[#CBEA7B] transition">Pricing</a>
+                    <a href="./pages/blog.html" class="text-[#FAFDF2] hover:text-[#CBEA7B] transition">Blog</a>
+                </nav>
+
+                <a href="#"
+                    class="bg-[#CBEA7B] px-[20px] max-[1441px]:px-[16px] py-[14px] max-[1441px]:py-[12px] rounded-[8px] font-sans font-semibold text-[#262626] max-[1441px]:text-sm text-lg leading-[150%] transition">
+                    Contact Us
+                </a>
+            </div>
+
+            <button type="button" aria-label="Open Menu" class="md:hidden shrink-0">
+                <img src="./assets/icons/menu.svg" alt="menu" class="w-[34px] h-[34px]">
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main></main>
+
+    <!-- Footer -->
+    <footer></footer>
+</body>
+
+</html>
