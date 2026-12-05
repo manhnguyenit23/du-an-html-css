@@ -13,6 +13,17 @@
     <style type="text/tailwindcss">
         @theme {
             --font-sans: "Urbanist", sans-serif;
+            --breakpoint-laptop: 1537px;
+        }
+
+        @layer utilities {
+            .no-scrollbar::-webkit-scrollbar {
+                display: none;
+            }
+            .no-scrollbar {
+                -ms-overflow-style: none;
+                scrollbar-width: none;
+            }
         }
     </style>
 </head>
@@ -21,7 +32,7 @@
     <!-- Header -->
     <header class="bg-[#1A3129] w-full font-sans text-[#FFFFFF]">
         <div
-            class="px-[162px] max-[1441px]:px-[80px] max-md:px-[16px] py-[14px] max-md:pt-[40px] md:pb-[14px] border-[#234338] border-b">
+            class="px-[162px] max-laptop:px-[80px] max-md:px-[16px] py-[14px] max-md:pt-[40px] md:pb-[14px] border-[#234338] border-b">
             <div class="mx-auto">
                 <a href="#"
                     class="relative flex justify-center items-center gap-[20px] max-[1441]:gap-[14px] bg-[#234338] px-[20px] py-[10px] border border-[#2C5446] rounded-[6px] w-full overflow-hidden text-[#FFFFFF] transition">
@@ -30,15 +41,15 @@
 
                     <div class="z-10 relative flex items-center gap-[6px]">
                         <img src="../assets/images/cricket-ball.svg" alt="cricket-ball" aria-hidden="true"
-                            class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]" />
+                            class="w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]" />
                         <span
-                            class="font-sans font-medium text-[#FFFFFF] max-md:text-sm max-[1441px]:text-base text-lg leading-[100%] whitespace-nowrap">
+                            class="font-sans font-medium text-[#FFFFFF] max-md:text-sm max-laptop:text-base text-lg leading-[100%] whitespace-nowrap">
                             Join Our Personalized Nutrition Demo For Free
                         </span>
                     </div>
 
                     <img src="../assets/icons/arrow-right.svg" alt="arrow-right" aria-hidden="true"
-                        class="z-10 relative w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]" />
+                        class="z-10 relative w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]" />
 
                     <img src="../assets/images/scribble-pattern.svg" alt="scribble-pattern-right" aria-hidden="true"
                         class="hidden md:block right-[39.82px] z-20 absolute w-[194.17px] h-[100px] object-contain -scale-x-100 pointer-events-none" />
@@ -47,18 +58,18 @@
         </div>
 
         <div
-            class="flex justify-between items-center mx-auto px-[162px] max-[1441px]:px-[16px] max-[1441px]:px-[80px] max-md:px-[16px] py-[20px]">
+            class="flex justify-between items-center mx-auto px-[162px] max-laptop:px-[16px] max-laptop:px-[80px] max-md:px-[16px] py-[20px]">
             <a href="../index.html" class="flex items-center gap-1">
                 <img src="../assets/images/logo.svg" alt="logo"
-                    class="w-[45px] max-[1441px]:w-[34px] h-[45px] max-[1441px]:h-[34px]">
-                <span class="font-sans font-semibold text-[#FFFFFF] text-base max-[1441px]:text-lg">
+                    class="w-[45px] max-laptop:w-[34px] h-[45px] max-laptop:h-[34px]">
+                <span class="font-sans font-semibold text-[#FFFFFF] text-base max-laptop:text-lg">
                     Nutritionist
                 </span>
             </a>
 
-            <div class="hidden md:flex items-center gap-[40px] max-[1441px]:gap-[30px]">
+            <div class="hidden md:flex items-center gap-[40px] max-laptop:gap-[30px]">
                 <nav aria-label="Main Navigation"
-                    class="hidden md:flex items-center gap-[26px] max-[1441px]:gap-[20px] font-sans font-semibold max-[1441px]:text-sm text-lg leading-[150%]">
+                    class="hidden md:flex items-center gap-[26px] max-laptop:gap-[20px] font-sans font-semibold max-laptop:text-sm text-lg leading-[150%]">
                     <a href="../index.html" class="text-[#FAFDF2] hover:text-[#CBEA7B]">Home</a>
                     <a href="./about.html" class="text-[#FAFDF2] hover:text-[#CBEA7B] transition">About</a>
                     <a href="./team.html" class="text-[#CBEA7B] transition">Team</a>
@@ -68,19 +79,172 @@
                 </nav>
 
                 <a href="#"
-                    class="bg-[#CBEA7B] px-[20px] max-[1441px]:px-[16px] py-[14px] max-[1441px]:py-[12px] rounded-[8px] font-sans font-semibold text-[#262626] max-[1441px]:text-sm text-lg leading-[150%] transition">
+                    class="bg-[#CBEA7B] px-[20px] max-laptop:px-[16px] py-[14px] max-laptop:py-[12px] rounded-[8px] font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg leading-[150%] transition">
                     Contact Us
                 </a>
             </div>
 
             <button type="button" aria-label="Open Menu" class="md:hidden shrink-0">
-                <img src="./assets/icons/menu.svg" alt="menu" class="w-[34px] h-[34px]">
+                <img src="../assets/icons/menu.svg" alt="menu" class="w-[34px] h-[34px]">
             </button>
         </div>
     </header>
 
     <!-- Main Content -->
-    <main></main>
+    <main>
+        <!-- Team Section -->
+        <section aria-labelledby="team-heading" class="mt-[100px] max-laptop:mt-[80px] max-lg:mt-[50px]">
+            <div class="flex flex-col px-[162px] max-laptop:px-[80px] max-lg:px-[16px]">
+                <div
+                    class="relative flex flex-col items-center gap-[80px] max-laptop:gap-[60px] max-lg:gap-[30px] bg-[#F6FBE9] p-[100px] max-laptop:p-[80px] max-lg:p-[30px] border border-[#E5F5BD] rounded-t-[12px] max-laptop:rounded-t-[10px]">
+                    <img src="../assets/images/logo-grid-pattern.svg" alt="logo-grid-pattern" class="top-0 absolute">
+                    <div
+                        class="z-10 relative bg-gradient-to-b from-[#CBEA7B] to-[#F6FBE9] p-[20px] max-laptop:p-[14px] border-[#FFFFFF] border-[6px] max-laptop:border-[4px] max-lg:border-[3px] rounded-[12px] max-laptop:rounded-[10px]">
+                        <div
+                            class="flex justify-center items-center w-[50px] max-laptop:w-[40px] max-lg:w-[34px] h-[50px] max-laptop:h-[40px] max-lg:h-[34px]">
+                            <img src="../assets/icons/logo.svg" alt="logo">
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-center gap-[20px] max-laptop:gap-[10px] max-lg:gap-[6px]">
+                        <h2
+                            class="font-sans font-semibold text-[#262626] text-[48px] max-laptop:text-[38px] max-lg:text-[28px] text-center leading-[150%]">
+                            Meet Our Team of
+                            Experts</h2>
+                        <p
+                            class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg text-center leading-[150%]">
+                            Our team at Nutritionist is composed of highly skilled professionals who are passionate
+                            about helping you achieve your health and wellness goals. With a diverse range of expertise
+                            in nutrition, coaching, and support, our team is dedicated to providing you with the
+                            guidance and personalized care you need. Get to know the experts behind our success and
+                            discover how they can make a positive impact on your journey to better health.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-[50px] max-laptop:gap-[40px] max-lg:gap-[30px]">
+                    <div
+                        class="flex justify-between items-center gap-[6px] max-lg:gap-[20px] bg-[#234338] max-lg:p-[20px] px-[150px] max-laptop:px-[80px] py-[30px] max-laptop:py-[24px] border-y-1 rounded-b-[12px] max-laptop:rounded-b-[10px] overflow-x-auto select-none no-scrollbar">
+                        <span
+                            class="bg-[#2C5446] hover:opacity-[.8] px-[20px] max-laptop:px-[18px] py-[14px] max-laptop:py-[12px] border border-[#356554] rounded-[8px] max-laptop:rounded-[6px] font-sans font-semibold text-[#FFFFFF] max-lg:text-sm max-laptop:text-base text-lg leading-[150%] whitespace-nowrap hover:cursor-pointer shrink-0">Management
+                            Team</span>
+                        <span
+                            class="hover:bg-[#2C5446] px-[20px] max-laptop:px-[18px] py-[14px] max-laptop:py-[12px] hover:border-[#356554] border-none rounded-[8px] max-laptop:rounded-[6px] font-sans font-semibold text-[#E6E6E6] max-lg:text-sm max-laptop:text-base text-lg leading-[150%] whitespace-nowrap hover:cursor-pointer shrink-0">Nutritionists
+                            and
+                            Dietitians</span>
+                        <span
+                            class="hover:bg-[#2C5446] px-[20px] max-laptop:px-[18px] py-[14px] max-laptop:py-[12px] hover:border-[#356554] border-none rounded-[8px] max-laptop:rounded-[6px] font-sans font-semibold text-[#E6E6E6] max-lg:text-sm max-laptop:text-base text-lg leading-[150%] whitespace-nowrap hover:cursor-pointer shrink-0">Customer
+                            Support</span>
+                        <span
+                            class="hover:bg-[#2C5446] px-[20px] max-laptop:px-[18px] py-[14px] max-laptop:py-[12px] hover:border-[#356554] border-none rounded-[8px] max-laptop:rounded-[6px] font-sans font-semibold text-[#E6E6E6] max-lg:text-sm max-laptop:text-base text-lg leading-[150%] whitespace-nowrap hover:cursor-pointer shrink-0">Marketing
+                            and
+                            Communications</span>
+                        <span
+                            class="hover:bg-[#2C5446] px-[20px] max-laptop:px-[18px] py-[14px] max-laptop:py-[12px] hover:border-[#356554] border-none rounded-[8px] max-laptop:rounded-[6px] font-sans font-semibold text-[#E6E6E6] max-lg:text-sm max-laptop:text-base text-lg leading-[150%] whitespace-nowrap hover:cursor-pointer shrink-0">Technology
+                            and
+                            Development</span>
+                    </div>
+
+                    <div class="flex flex-wrap gap-[30px] max-laptop:gap-[20px] max-lg:px-[16px]">
+                        <div class="flex flex-col flex-1 min-w-0 max-lg:basis-full">
+                            <div class="relative bg-[#CBEA7B] rounded-[12px] overflow-hidden">
+                                <div
+                                    class="absolute inset-0 bg-[url(../assets/images/graphy.png)] bg-repeat opacity-50 pointer-events-none mix-blend-luminosity">
+                                </div>
+                                <img src="../assets/images/tablet-smiling-student-abstract-business-removebg-preview.png"
+                                    alt="Sarah Mitchell"
+                                    class="block z-10 relative w-full h-[406px] max-latop:h-[342px] max-sm:h-[373px] max-lg:h-[800px] object-cover object-top" />
+                            </div>
+                            <div class="z-10 relative -mt-[55px] max-lg:-mt-[40px] pr-[106px] max-laptop:pr-[60px]">
+                                <div
+                                    class="flex flex-col gap-[4px] max-laptop:gap-[2px] bg-[#F6FBE9] p-[30px] max-laptop:p-[20px] rounded-tr-[20px]">
+                                    <h4
+                                        class="font-sans font-semibold text-[#262626] max-laptop:text-xl text-2xl leading-[28px]">
+                                        Sarah
+                                        Mitchell</h4>
+                                    <p
+                                        class="font-sans font-medium text-[#4C4C4D] max-2xl:text-base text-lg leading-[24px]">
+                                        Founder and
+                                        CEO</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col flex-1 min-w-0 max-lg:basis-full">
+                            <div class="relative bg-[#CBEA7B] rounded-[12px] overflow-hidden">
+                                <div
+                                    class="absolute inset-0 bg-[url(../assets/images/graphy.png)] bg-repeat opacity-50 pointer-events-none mix-blend-luminosity">
+                                </div>
+                                <img src="../assets/images/portrait-female-teacher-holding-notepad-green-removebg-preview.png"
+                                    alt="Sarah Mitchell"
+                                    class="block z-10 relative w-full h-[406px] max-latop:h-[342px] max-sm:h-[373px] max-lg:h-[800px] object-cover object-top" />
+                            </div>
+                            <div class="z-10 relative -mt-[55px] max-lg:-mt-[40px] pr-[106px] max-laptop:pr-[60px]">
+                                <div
+                                    class="flex flex-col gap-[4px] max-laptop:gap-[2px] bg-[#F6FBE9] p-[30px] max-laptop:p-[20px] rounded-tr-[20px]">
+                                    <h4
+                                        class="font-sans font-semibold text-[#262626] max-laptop:text-xl text-2xl leading-[28px]">
+                                        Sarah
+                                        Mitchell</h4>
+                                    <p
+                                        class="font-sans font-medium text-[#4C4C4D] max-2xl:text-base text-lg leading-[24px]">
+                                        Founder and
+                                        CEO</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col flex-1 min-w-0 max-lg:basis-full">
+                            <div class="relative bg-[#CBEA7B] rounded-[12px] overflow-hidden">
+                                <div
+                                    class="absolute inset-0 bg-[url(../assets/images/graphy.png)] bg-repeat opacity-50 pointer-events-none mix-blend-luminosity">
+                                </div>
+                                <img src="../assets/images/handsome-man-suit-standing-outdoors-park-removebg-preview.png"
+                                    alt="Sarah Mitchell"
+                                    class="block z-10 relative w-full h-[406px] max-latop:h-[342px] max-sm:h-[373px] max-lg:h-[800px] object-cover object-top" />
+                            </div>
+                            <div class="z-10 relative -mt-[55px] max-lg:-mt-[40px] pr-[106px] max-laptop:pr-[60px]">
+                                <div
+                                    class="flex flex-col gap-[4px] max-laptop:gap-[2px] bg-[#F6FBE9] p-[30px] max-laptop:p-[20px] rounded-tr-[20px]">
+                                    <h4
+                                        class="font-sans font-semibold text-[#262626] max-laptop:text-xl text-2xl leading-[28px]">
+                                        Sarah
+                                        Mitchell</h4>
+                                    <p
+                                        class="font-sans font-medium text-[#4C4C4D] max-2xl:text-base text-lg leading-[24px]">
+                                        Founder and
+                                        CEO</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col flex-1 min-w-0 max-lg:basis-full">
+                            <div class="relative bg-[#CBEA7B] rounded-[12px] overflow-hidden">
+                                <div
+                                    class="absolute inset-0 bg-[url(../assets/images/graphy.png)] bg-repeat opacity-50 pointer-events-none mix-blend-luminosity">
+                                </div>
+                                <img src="../assets/images/front-view-young-beautiful-lady-white-t-shirt-black-jeans-coat-holding-green-book-white-removebg-preview.png"
+                                    alt="Sarah Mitchell"
+                                    class="block z-10 relative w-full h-[406px] max-latop:h-[342px] max-sm:h-[373px] max-lg:h-[800px] object-cover object-top" />
+                            </div>
+                            <div class="z-10 relative -mt-[55px] max-lg:-mt-[40px] pr-[106px] max-laptop:pr-[60px]">
+                                <div
+                                    class="flex flex-col gap-[4px] max-laptop:gap-[2px] bg-[#F6FBE9] p-[30px] max-laptop:p-[20px] rounded-tr-[20px]">
+                                    <h4
+                                        class="font-sans font-semibold text-[#262626] max-laptop:text-xl text-2xl leading-[28px]">
+                                        Sarah
+                                        Mitchell</h4>
+                                    <p
+                                        class="font-sans font-medium text-[#4C4C4D] max-2xl:text-base text-lg leading-[24px]">
+                                        Founder and
+                                        CEO</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer></footer>
