@@ -30,12 +30,12 @@
 
 <body>
     <!-- Header -->
-    <header class="bg-[#1A3129] w-full font-sans text-[#FFFFFF]">
+    <header id="header" class="bg-[#1A3129] w-full font-sans text-[#FFFFFF]">
         <div
             class="px-[162px] max-laptop:px-[80px] max-md:px-[16px] py-[14px] max-md:pt-[40px] md:pb-[14px] border-[#234338] border-b">
             <div class="mx-auto">
                 <a href="#"
-                    class="relative flex justify-center items-center gap-[20px] max-[1441]:gap-[14px] bg-[#234338] px-[20px] py-[10px] border border-[#2C5446] rounded-[6px] w-full overflow-hidden text-[#FFFFFF] transition">
+                    class="relative flex justify-center items-center gap-[20px] max-[1441]:gap-[14px] bg-[#234338] px-[20px] py-[10px] border border-[#2C5446] rounded-[6px] w-full overflow-hidden text-[#FFFFFF] transition select-none">
                     <img src="../assets/images/scribble-pattern.svg" alt="scribble-pattern-left" aria-hidden="true"
                         class="hidden md:block left-[40px] z-20 absolute w-[194.17px] h-[100px] object-contain pointer-events-none" />
 
@@ -59,7 +59,7 @@
 
         <div
             class="flex justify-between items-center mx-auto px-[162px] max-laptop:px-[16px] max-laptop:px-[80px] max-md:px-[16px] py-[20px]">
-            <a href="../index.html" class="flex items-center gap-1">
+            <a href="./index.html" class="flex items-center gap-1 select-none">
                 <img src="../assets/images/logo.svg" alt="logo"
                     class="w-[45px] max-laptop:w-[34px] h-[45px] max-laptop:h-[34px]">
                 <span class="font-sans font-semibold text-[#FFFFFF] text-base max-laptop:text-lg">
@@ -69,7 +69,7 @@
 
             <div class="hidden md:flex items-center gap-[40px] max-laptop:gap-[30px]">
                 <nav aria-label="Main Navigation"
-                    class="hidden md:flex items-center gap-[26px] max-laptop:gap-[20px] font-sans font-semibold max-laptop:text-sm text-lg leading-[150%]">
+                    class="hidden md:flex items-center gap-[26px] max-laptop:gap-[20px] font-sans font-semibold max-laptop:text-sm text-lg leading-[150%] select-none">
                     <a href="../index.html" class="text-[#FAFDF2] hover:text-[#CBEA7B]">Home</a>
                     <a href="./about.html" class="text-[#FAFDF2] hover:text-[#CBEA7B] transition">About</a>
                     <a href="./team.html" class="text-[#CBEA7B] transition">Team</a>
@@ -79,7 +79,7 @@
                 </nav>
 
                 <a href="#"
-                    class="bg-[#CBEA7B] px-[20px] max-laptop:px-[16px] py-[14px] max-laptop:py-[12px] rounded-[8px] font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg leading-[150%] transition">
+                    class="bg-[#CBEA7B] hover:opacity-[.8] px-[20px] max-laptop:px-[16px] py-[14px] max-laptop:py-[12px] rounded-[8px] font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg leading-[150%] transition select-none">
                     Contact Us
                 </a>
             </div>
@@ -249,14 +249,15 @@
         <section aria-labelledby="team-heading" class="mt-[150px] max-laptop:mt-[100px] max-lg:mt-[50px]">
             <div class="flex flex-col px-[162px] max-laptop:px-[80px] max-lg:px-[16px]">
                 <div
-                    class="z-[-2] relative flex max-md:flex-col items-center gap-[150px] max-md:gap-[20px] bg-[#F6FBE9] p-[80px] max-laptop:p-[60px] border border-[#E5F5BD] rounded-[12px] max-laptop:rounded-[10px]">
-                    <div class="top-0 left-0 z-[-1] absolute max-laptop:max-w-[107px] max-laptop:max-h-[91px]">
+                    class="relative flex max-md:flex-col items-center gap-[150px] max-md:gap-[20px] bg-[#F6FBE9] p-[80px] max-laptop:p-[60px] border border-[#E5F5BD] rounded-[12px] max-laptop:rounded-[10px]">
+                    <div class="top-0 left-0 z-0 absolute max-laptop:max-w-[107px] max-laptop:max-h-[91px]">
                         <img src="../assets/images/cta-stripes-top-left.svg" alt="cta-stripes-top-left">
                     </div>
-                    <div class="right-0 bottom-0 z-[-1] absolute max-laptop:max-w-[107px] max-laptop:max-h-[91px]">
+                    <div class="right-0 bottom-0 z-0 absolute max-laptop:max-w-[107px] max-laptop:max-h-[91px]">
                         <img src="../assets/images/cta-clover-bottom-right.svg" alt="cta-clover-bottom-right">
                     </div>
-                    <div class="flex flex-col flex-1 justify-center gap-[14px] max-laptop:gap-[10px] min-w-0">
+                    <div
+                        class="z-10 relative flex flex-col flex-1 justify-center gap-[14px] max-laptop:gap-[10px] min-w-0">
                         <h3
                             class="font-sans font-semibold text-[#262626] text-[34px] max-laptop:text-[26px] max-md:text-2xl max-md:text-center leading-[150%]">
                             Join Our Team
@@ -269,7 +270,7 @@
                         </p>
                     </div>
                     <div
-                        class="bg-[#CBEA7B] px-[24px] max-laptop:px-[20px] py-[18px] max-laptop:py-[14px] border border-[#CBEA7B] rounded-[8px] max-laptop:rounded-[6px] max-md:w-full font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg max-md:text-center leading-[150%]">
+                        class="z-10 relative bg-[#CBEA7B] hover:opacity-[.8] px-[24px] max-laptop:px-[20px] py-[18px] max-laptop:py-[14px] border border-[#CBEA7B] rounded-[8px] max-laptop:rounded-[6px] max-md:w-full font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg max-md:text-center leading-[150%] cursor-pointer select-none">
                         Apply Now
                     </div>
                 </div>
@@ -278,7 +279,86 @@
     </main>
 
     <!-- Footer -->
-    <footer></footer>
+    <footer class="mt-[150px] max-laptop:mt-[100px] max-lg:mt-[50px]">
+        <div
+            class="flex flex-col gap-[50px] max-laptop:gap-[40px] bg-[#1A3129] px-[162px] max-laptop:px-[80px] max-lg:px-[16px] py-[50px] border border-[#262626]">
+            <div class="flex justify-between">
+                <a href="../index.html" class="flex items-center gap-1 cursor-pointer select-none">
+                    <img src="../assets/images/logo.svg" alt="logo"
+                        class="w-[45px] max-laptop:w-[30px] h-[45px] max-laptop:h-[30px]">
+                    <span class="font-sans font-semibold text-[#FFFFFF] max-laptop:text-sm text-base">
+                        Nutritionist
+                    </span>
+                </a>
+                <nav aria-label="Main Navigation"
+                    class="hidden md:flex items-center gap-[26px] max-laptop:gap-[16px] font-sans font-semibold max-laptop:text-sm text-lg leading-[150%] select-none">
+                    <a href="../index.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Home</a>
+                    <a href="./about.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">About</a>
+                    <a href="./team.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Team</a>
+                    <a href="./process.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Process</a>
+                    <a href="./pricing.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Pricing</a>
+                    <a href="./blog.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Blog</a>
+                </nav>
+                <div class="flex items-center gap-[20px] max-laptop:gap-[14px] max-lg:gap-[6px] max-lg:text-base">
+                    <span class="font-sans font-semibold text-[#FFFFFF] max-laptop:text-base text-lg leading-[150%]">Got
+                        To Top</span>
+                    <a href="#header"
+                        class="bg-[#234338] hover:opacity-[.8] p-[14px] max-laptop:p-[12px] rounded-[73px] cursor-pointer select-none">
+                        <div class="flex justify-center items-center w-[34px] h-[34px]">
+                            <img src="../assets/icons/arrow-top.svg" alt="arrow-top">
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Nav Mobile -->
+            <nav aria-label="Mobile Footer Navigation"
+                class="lg:hidden flex flex-wrap gap-x-[24px] gap-y-[14px] font-sans font-medium text-base leading-[150%] select-none">
+                <a href="../index.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Home</a>
+                <a href="./about.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">About</a>
+                <a href="./team.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Team</a>
+                <a href="./process.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Process</a>
+                <a href="./pricing.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Pricing</a>
+                <a href="./blog.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Blog</a>
+                <a href="./contact.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Contact</a>
+            </nav>
+
+            <div
+                class="flex max-lg:flex-col justify-between items-center max-lg:gap-[20px] bg-[#234338] max-lg:p-[20px] py-[16px] max-laptop:py-[14px] pr-[30px] max-laptop:pr-[26px] pl-[20px] max-laptop:pl-[16px] border border-[#2C5446] rounded-[8px]">
+                <div class="flex max-lg:flex-col gap-[20px] max-lg:gap-[16px] max-lg:w-full">
+                    <div
+                        class="flex max-lg:justify-center items-center gap-[6px] max-laptop:gap-[4px] p-[14px] max-laptop:p-[12px] border border-[#2C5446] rounded-[6px]">
+                        <div
+                            class="flex justify-center items-center w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
+                            <img src="../assets/icons/email.svg" alt="email">
+                        </div>
+                        <p class="font-sans font-medium text-[#FFFFFF] max-laptop:text-base text-lg leading-[150%]">
+                            hello@squareup.com</p>
+                    </div>
+                    <div
+                        class="flex max-lg:justify-center items-center gap-[6px] max-laptop:gap-[4px] p-[14px] max-laptop:p-[12px] border border-[#2C5446] rounded-[6px]">
+                        <div
+                            class="flex justify-center items-center w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
+                            <img src="../assets/icons/phone.svg" alt="phone">
+                        </div>
+                        <p class="font-sans font-medium text-[#FFFFFF] max-laptop:text-base text-lg leading-[150%]">
+                            +91 91813 23 2309</p>
+                    </div>
+                    <div
+                        class="flex max-lg:justify-center items-center gap-[6px] max-laptop:gap-[4px] p-[14px] max-laptop:p-[12px] border border-[#2C5446] rounded-[6px]">
+                        <div
+                            class="flex justify-center items-center w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
+                            <img src="../assets/icons/address.svg" alt="address">
+                        </div>
+                        <p class="font-sans font-medium text-[#FFFFFF] max-laptop:text-base text-lg leading-[150%]">
+                            Somewhere in the World
+                        </p>
+                    </div>
+                </div>
+                <p class="font-sans text-[#F2F2F2] text-lg leading-[150%] select-none">© 2023 Nutritionist. All rights
+                    reserved.</p>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>
