@@ -13,32 +13,33 @@
     <style type="text/tailwindcss">
         @theme {
             --font-sans: "Urbanist", sans-serif;
+            --breakpoint-laptop: 1537px;
         }
     </style>
 </head>
 
 <body>
     <!-- Header -->
-    <header class="bg-[#1A3129] w-full font-sans text-[#FFFFFF]">
+    <header id="header" class="bg-[#1A3129] w-full font-sans text-[#FFFFFF]">
         <div
-            class="px-[162px] max-[1441px]:px-[80px] max-md:px-[16px] py-[14px] max-md:pt-[40px] md:pb-[14px] border-[#234338] border-b">
+            class="px-[162px] max-laptop:px-[80px] max-md:px-[16px] py-[14px] max-md:pt-[40px] md:pb-[14px] border-[#234338] border-b">
             <div class="mx-auto">
                 <a href="#"
-                    class="relative flex justify-center items-center gap-[20px] max-[1441]:gap-[14px] bg-[#234338] px-[20px] py-[10px] border border-[#2C5446] rounded-[6px] w-full overflow-hidden text-[#FFFFFF] transition">
+                    class="relative flex justify-center items-center gap-[20px] max-[1441]:gap-[14px] bg-[#234338] px-[20px] py-[10px] border border-[#2C5446] rounded-[6px] w-full overflow-hidden text-[#FFFFFF] transition select-none">
                     <img src="./assets/images/scribble-pattern.svg" alt="scribble-pattern-left" aria-hidden="true"
                         class="hidden md:block left-[40px] z-20 absolute w-[194.17px] h-[100px] object-contain pointer-events-none" />
 
                     <div class="z-10 relative flex items-center gap-[6px]">
                         <img src="./assets/images/cricket-ball.svg" alt="cricket-ball" aria-hidden="true"
-                            class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]" />
+                            class="w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]" />
                         <span
-                            class="font-sans font-medium text-[#FFFFFF] max-md:text-sm max-[1441px]:text-base text-lg leading-[100%] whitespace-nowrap">
+                            class="font-sans font-medium text-[#FFFFFF] max-md:text-sm max-laptop:text-base text-lg leading-[100%] whitespace-nowrap">
                             Join Our Personalized Nutrition Demo For Free
                         </span>
                     </div>
 
                     <img src="./assets/icons/arrow-right.svg" alt="arrow-right" aria-hidden="true"
-                        class="z-10 relative w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]" />
+                        class="z-10 relative w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]" />
 
                     <img src="./assets/images/scribble-pattern.svg" alt="scribble-pattern-right" aria-hidden="true"
                         class="hidden md:block right-[39.82px] z-20 absolute w-[194.17px] h-[100px] object-contain -scale-x-100 pointer-events-none" />
@@ -47,18 +48,18 @@
         </div>
 
         <div
-            class="flex justify-between items-center mx-auto px-[162px] max-[1441px]:px-[16px] max-[1441px]:px-[80px] max-md:px-[16px] py-[20px]">
-            <a href="./index.html" class="flex items-center gap-1">
+            class="flex justify-between items-center mx-auto px-[162px] max-laptop:px-[16px] max-laptop:px-[80px] max-md:px-[16px] py-[20px]">
+            <a href="./index.html" class="flex items-center gap-1 select-none">
                 <img src="./assets/images/logo.svg" alt="logo"
-                    class="w-[45px] max-[1441px]:w-[34px] h-[45px] max-[1441px]:h-[34px]">
-                <span class="font-sans font-semibold text-[#FFFFFF] text-base max-[1441px]:text-lg">
+                    class="w-[45px] max-laptop:w-[34px] h-[45px] max-laptop:h-[34px]">
+                <span class="font-sans font-semibold text-[#FFFFFF] text-base max-laptop:text-lg">
                     Nutritionist
                 </span>
             </a>
 
-            <div class="hidden md:flex items-center gap-[40px] max-[1441px]:gap-[30px]">
+            <div class="hidden md:flex items-center gap-[40px] max-laptop:gap-[30px]">
                 <nav aria-label="Main Navigation"
-                    class="hidden md:flex items-center gap-[26px] max-[1441px]:gap-[20px] font-sans font-semibold max-[1441px]:text-sm text-lg leading-[150%]">
+                    class="hidden md:flex items-center gap-[26px] max-laptop:gap-[20px] font-sans font-semibold max-laptop:text-sm text-lg leading-[150%] select-none">
                     <a href="./index.html" class="text-[#CBEA7B]">Home</a>
                     <a href="./pages/about.html" class="text-[#FAFDF2] hover:text-[#CBEA7B] transition">About</a>
                     <a href="./pages/team.html" class="text-[#FAFDF2] hover:text-[#CBEA7B] transition">Team</a>
@@ -68,7 +69,7 @@
                 </nav>
 
                 <a href="#"
-                    class="bg-[#CBEA7B] px-[20px] max-[1441px]:px-[16px] py-[14px] max-[1441px]:py-[12px] rounded-[8px] font-sans font-semibold text-[#262626] max-[1441px]:text-sm text-lg leading-[150%] transition">
+                    class="bg-[#CBEA7B] hover:opacity-[.8] px-[20px] max-laptop:px-[16px] py-[14px] max-laptop:py-[12px] rounded-[8px] font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg leading-[150%] transition select-none">
                     Contact Us
                 </a>
             </div>
@@ -84,7 +85,7 @@
         <!-- Hero Section -->
         <section aria-labelledby="hero-heading">
             <div
-                class="flex max-lg:flex-col items-stretch gap-[50px] max-[1441px]:gap-[40px] max-lg:gap-0 pr-[162px] max-[1441px]:pr-[80px] max-lg:pr-0 h-[832px] max-[1441px]:h-[712px] max-lg:h-auto">
+                class="flex max-lg:flex-col items-stretch gap-[50px] max-laptop:gap-[40px] max-lg:gap-0 pr-[162px] max-laptop:pr-[80px] max-lg:pr-0 h-[832px] max-laptop:h-[712px] max-lg:h-auto">
                 <!-- Image Hero Section -->
                 <div
                     class="flex-[5] max-lg:flex-none bg-[#DCF1A7] max-lg:rounded-bl-[50px] rounded-br-[50px] sm:max-lg:h-[500px] max-lg:h-[380px] overflow-hidden">
@@ -98,24 +99,24 @@
 
                 <!-- Content Hero Section -->
                 <div
-                    class="flex flex-col flex-[4] max-lg:flex-none justify-center max-lg:items-center gap-[70px] max-[1441px]:gap-[50px] max-lg:gap-[30px] max-lg:px-[16px] py-[100px] max-[1441px]:py-[72px] max-lg:pt-0 min-w-0 max-lg:text-center">
-                    <div class="flex flex-col max-lg:items-center gap-[50px] max-[1441px]:gap-[40px] max-lg:gap-[30px]">
-                        <div class="flex flex-col max-lg:items-center gap-[20px] max-[1441px]:gap-[16px]">
+                    class="flex flex-col flex-[4] max-lg:flex-none justify-center max-lg:items-center gap-[70px] max-laptop:gap-[50px] max-lg:gap-[30px] max-lg:px-[16px] py-[100px] max-laptop:py-[72px] max-lg:pt-0 min-w-0 max-lg:text-center">
+                    <div class="flex flex-col max-lg:items-center gap-[50px] max-laptop:gap-[40px] max-lg:gap-[30px]">
+                        <div class="flex flex-col max-lg:items-center gap-[20px] max-laptop:gap-[16px]">
                             <p
-                                class="font-sans font-semibold text-[#1A3129] text-[28px] max-[1441px]:text-[22px] max-lg:text-lg">
+                                class="font-sans font-semibold text-[#1A3129] text-[28px] max-laptop:text-[22px] max-lg:text-lg">
                                 <span
-                                    class="inline-block py-[10px] max-[1441px]:py-[8px] border-[#CBEA7B] border-b-[3px]">
+                                    class="inline-block py-[10px] max-laptop:py-[8px] border-[#CBEA7B] border-b-[3px]">
                                     Transform Your ❤️ Health with
                                 </span>
                             </p>
 
                             <h1 id="hero-heading"
-                                class="font-sans font-bold text-[#1A3129] text-[58px] max-[1441px]:text-[48px] max-lg:text-[38px] leading-[120%]">
+                                class="font-sans font-bold text-[#1A3129] text-[58px] max-laptop:text-[48px] max-lg:text-[38px] leading-[120%]">
                                 Personalized Nutrition Coaching
                             </h1>
 
                             <p
-                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                 Welcome to Nutritionist, your partner in achieving optimal health through personalized
                                 nutrition coaching. Our certified nutritionists are here to guide you on your weight
                                 loss journey, providing customized plans and ongoing support. Start your transformation
@@ -123,32 +124,32 @@
                             </p>
                         </div>
 
-                        <div class="flex max-lg:justify-center items-center gap-[20px] max-[1441px]:gap-[14px]">
+                        <div class="flex max-lg:justify-center items-center gap-[20px] max-laptop:gap-[14px]">
                             <a href="#"
-                                class="bg-[#CBEA7B] px-[20px] max-[1441px]:px-[16px] py-[16px] max-[1441px]:py-[14px] rounded-[8px] max-[1441px]:rounded-[6px] font-sans font-semibold text-[#262626] max-[1441px]:text-sm text-lg leading-[150%]">
+                                class="bg-[#CBEA7B] hover:opacity-[.8] px-[20px] max-laptop:px-[16px] py-[16px] max-laptop:py-[14px] rounded-[8px] max-laptop:rounded-[6px] font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg leading-[150%]">
                                 Get Starter Today
                             </a>
 
                             <a href="#"
-                                class="bg-[#F6FBE9] px-[24px] max-[1441px]:px-[20px] py-[16px] max-[1441px]:py-[14px] border border-[#E5F5BD] rounded-[8px] max-[1441px]:rounded-[6px] font-sans font-semibold text-[#262626] max-[1441px]:text-sm text-lg leading-[150%]">
+                                class="bg-[#F6FBE9] hover:bg-[#CBEA7B] px-[24px] max-laptop:px-[20px] py-[16px] max-laptop:py-[14px] border border-[#E5F5BD] rounded-[8px] max-laptop:rounded-[6px] font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg leading-[150%]">
                                 Book a Demo
                             </a>
                         </div>
                     </div>
 
                     <div
-                        class="z-10 relative flex max-lg:flex-col items-center gap-[8px] max-[1441px]:gap-[6px] max-lg:gap-[4px] max-lg:order-first max-lg:-mt-[30px]">
+                        class="z-10 relative flex max-lg:flex-col items-center gap-[8px] max-laptop:gap-[6px] max-lg:gap-[4px] max-lg:order-first max-lg:-mt-[30px]">
                         <div
-                            class="flex items-center bg-[#FAFDF2] px-[10px] max-[1441px]:px-[8px] py-[8px] max-[1441px]:py-[6px] border border-[#CBEA7B] rounded-[58px]">
+                            class="flex items-center bg-[#FAFDF2] px-[10px] max-laptop:px-[8px] py-[8px] max-laptop:py-[6px] border border-[#CBEA7B] rounded-[58px]">
                             <img src="./assets/images/img-hero-1.png" alt="img-hero-1" aria-hidden="true"
-                                class="z-10 relative rounded-full ring-2 ring-white w-[50px] max-[1441px]:w-[40px] h-[50px] max-[1441px]:h-[40px] object-cover shrink-0" />
+                                class="z-10 relative rounded-full ring-2 ring-white w-[50px] max-laptop:w-[40px] h-[50px] max-laptop:h-[40px] object-cover shrink-0" />
                             <img src="./assets/images/img-hero-2.png" alt="img-hero-2" aria-hidden="true"
-                                class="z-20 relative -ml-[18px] max-[1441px]:-ml-[14px] rounded-full ring-2 ring-white w-[50px] max-[1441px]:w-[40px] h-[50px] max-[1441px]:h-[40px] object-cover shrink-0" />
+                                class="z-20 relative -ml-[18px] max-laptop:-ml-[14px] rounded-full ring-2 ring-white w-[50px] max-laptop:w-[40px] h-[50px] max-laptop:h-[40px] object-cover shrink-0" />
                             <img src="./assets/images/img-hero-3.png" alt="img-hero-3" aria-hidden="true"
-                                class="z-30 relative -ml-[18px] max-[1441px]:-ml-[14px] rounded-full ring-2 ring-white w-[50px] max-[1441px]:w-[40px] h-[50px] max-[1441px]:h-[40px] object-cover shrink-0" />
+                                class="z-30 relative -ml-[18px] max-laptop:-ml-[14px] rounded-full ring-2 ring-white w-[50px] max-laptop:w-[40px] h-[50px] max-laptop:h-[40px] object-cover shrink-0" />
                         </div>
 
-                        <p class="font-sans max-lg:text-base max-[1441px]:text-lg text-xl leading-[150%]">
+                        <p class="font-sans max-lg:text-base max-laptop:text-lg text-xl leading-[150%]">
                             <span class="font-bold text-[#468671]">430+</span>
                             <span class="font-semibold text-[#333333]">Happy Customers</span>
                         </p>
@@ -158,135 +159,135 @@
         </section>
 
         <!-- Features Section -->
-        <section aria-labelledby="features-heading" class="mt-[150px] max-[1441px]:mt-[100px] max-lg:mt-[50px]">
+        <section aria-labelledby="features-heading" class="mt-[150px] max-laptop:mt-[100px] max-lg:mt-[50px]">
             <div
-                class="flex flex-col items-center gap-[80px] max-[1441px]:gap-[60px] max-lg:gap-[50px] px-[162px] max-[1441px]:px-[80px] max-lg:px-[16px]">
+                class="flex flex-col items-center gap-[80px] max-laptop:gap-[60px] max-lg:gap-[50px] px-[162px] max-laptop:px-[80px] max-lg:px-[16px]">
                 <div
-                    class="flex flex-col items-center gap-[10px] max-[1441px]:gap-[6px] px-[300px] max-[1441px]:px-[250px] max-lg:px-[16px]">
+                    class="flex flex-col items-center gap-[10px] max-laptop:gap-[6px] px-[300px] max-laptop:px-[250px] max-lg:px-[16px]">
                     <h2
-                        class="font-sans font-bold text-[#262626] text-[48px] max-[1441px]:text-[38px] max-lg:text-[28px] leading-[150%]">
+                        class="font-sans font-bold text-[#262626] text-[48px] max-laptop:text-[38px] max-lg:text-[28px] leading-[150%]">
                         Features</h2>
                     <p
-                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg text-center leading-[150%]">
+                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg text-center leading-[150%]">
                         Welcome to the Feature
                         Section of Nutritionist, your ultimate destination for all things
                         nutrition and wellness.</p>
                 </div>
 
-                <div class="flex flex-col gap-[30px] max-[1441px]:gap-[20px]">
-                    <div class="flex max-lg:flex-wrap gap-[30px] max-[1441px]:gap-[20px]">
+                <div class="flex flex-col gap-[30px] max-laptop:gap-[20px]">
+                    <div class="flex max-lg:flex-wrap gap-[30px] max-laptop:gap-[20px]">
                         <div
-                            class="flex flex-col flex-1 gap-[24px] max-[1441px]:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-[1441px]:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex items-center gap-[14px] max-[1441px]:gap-[10px]">
+                            class="flex flex-col flex-1 gap-[24px] max-laptop:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-laptop:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex items-center gap-[14px] max-laptop:gap-[10px]">
                                 <div
-                                    class="bg-[#CBEA7B] p-[14px] max-[1441px]:p-[12px] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                    class="bg-[#CBEA7B] p-[14px] max-laptop:p-[12px] rounded-[8px] max-laptop:rounded-[6px]">
                                     <img src="./assets/icons/flower.svg" alt="flower"
-                                        class="w-[40px] max-[1441px]:w-[30px] h-[40px] max-[1441px]:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
+                                        class="w-[40px] max-laptop:w-[30px] h-[40px] max-laptop:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
                                 </div>
                                 <p
-                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-[1441px]:text-xl text-2xl leading-[150%]">
+                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-laptop:text-xl text-2xl leading-[150%]">
                                     Personalized
                                     Nutrition Plans</p>
                             </div>
                             <p
-                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                 Receive a tailored
                                 nutrition plan designed specifically for your body and goals. Our
                                 certified nutritionists will consider your unique needs, dietary preferences, and health
                                 conditions to create a plan that suits you best.</p>
                         </div>
                         <div
-                            class="flex flex-col flex-1 gap-[24px] max-[1441px]:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-[1441px]:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex items-center gap-[14px] max-[1441px]:gap-[10px]">
+                            class="flex flex-col flex-1 gap-[24px] max-laptop:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-laptop:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex items-center gap-[14px] max-laptop:gap-[10px]">
                                 <div
-                                    class="bg-[#CBEA7B] p-[14px] max-[1441px]:p-[12px] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                    class="bg-[#CBEA7B] p-[14px] max-laptop:p-[12px] rounded-[8px] max-laptop:rounded-[6px]">
                                     <img src="./assets/icons/graduation-cap.svg" alt="flower"
-                                        class="w-[40px] max-[1441px]:w-[30px] h-[40px] max-[1441px]:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
+                                        class="w-[40px] max-laptop:w-[30px] h-[40px] max-laptop:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
                                 </div>
                                 <p
-                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-[1441px]:text-xl text-2xl leading-[150%]">
+                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-laptop:text-xl text-2xl leading-[150%]">
                                     Guidance from Certified Nutritionists</p>
                             </div>
                             <p
-                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                 Our team of experienced and certified nutritionists will provide professional guidance
                                 and support throughout your journey. They will answer your questions, address your
                                 concerns, and keep you motivated as you work towards your goals.</p>
                         </div>
                     </div>
 
-                    <div class="flex max-lg:flex-wrap gap-[30px] max-[1441px]:gap-[20px]">
+                    <div class="flex max-lg:flex-wrap gap-[30px] max-laptop:gap-[20px]">
                         <div
-                            class="flex flex-col flex-1 gap-[24px] max-[1441px]:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-[1441px]:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex items-center gap-[14px] max-[1441px]:gap-[10px]">
+                            class="flex flex-col flex-1 gap-[24px] max-laptop:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-laptop:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex items-center gap-[14px] max-laptop:gap-[10px]">
                                 <div
-                                    class="bg-[#CBEA7B] p-[14px] max-[1441px]:p-[12px] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                    class="bg-[#CBEA7B] p-[14px] max-laptop:p-[12px] rounded-[8px] max-laptop:rounded-[6px]">
                                     <img src="./assets/icons/food-tracking.svg" alt="food-tracking"
-                                        class="w-[40px] max-[1441px]:w-[30px] h-[40px] max-[1441px]:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
+                                        class="w-[40px] max-laptop:w-[30px] h-[40px] max-laptop:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
                                 </div>
                                 <p
-                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-[1441px]:text-xl text-2xl leading-[150%]">
+                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-laptop:text-xl text-2xl leading-[150%]">
                                     Food Tracking and Analysis</p>
                             </div>
                             <p
-                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                 Effortlessly track your food intake using our user-friendly app. Our nutritionists will
                                 analyze your data to provide insights into your eating habits, help you identify areas
                                 for improvement, and make personalized recommendations.</p>
                         </div>
                         <div
-                            class="flex flex-col flex-1 gap-[24px] max-[1441px]:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-[1441px]:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 flex-colmax-lg:basis-full">
-                            <div class="flex items-center gap-[14px] max-[1441px]:gap-[10px]">
+                            class="flex flex-col flex-1 gap-[24px] max-laptop:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-laptop:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-laptop:rounded-[10px] min-w-0 flex-colmax-lg:basis-full">
+                            <div class="flex items-center gap-[14px] max-laptop:gap-[10px]">
                                 <div
-                                    class="bg-[#CBEA7B] p-[14px] max-[1441px]:p-[12px] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                    class="bg-[#CBEA7B] p-[14px] max-laptop:p-[12px] rounded-[8px] max-laptop:rounded-[6px]">
                                     <img src="./assets/icons/meal-planning.svg" alt="meal-planning"
-                                        class="w-[40px] max-[1441px]:w-[30px] h-[40px] max-[1441px]:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
+                                        class="w-[40px] max-laptop:w-[30px] h-[40px] max-laptop:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
                                 </div>
                                 <p
-                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-[1441px]:text-xl text-2xl leading-[150%]">
+                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-laptop:text-xl text-2xl leading-[150%]">
                                     Meal Planning and Recipes</p>
                             </div>
                             <p
-                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                 Access a vast collection of delicious and healthy recipes tailored to your dietary
                                 needs. Our nutritionists will also create personalized meal plans, making it easier for
                                 you to stay on track and enjoy nutritious meals.</p>
                         </div>
                     </div>
 
-                    <div class="flex max-lg:flex-wrap gap-[30px] max-[1441px]:gap-[20px]">
+                    <div class="flex max-lg:flex-wrap gap-[30px] max-laptop:gap-[20px]">
                         <div
-                            class="flex flex-col flex-1 gap-[24px] max-[1441px]:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-[1441px]:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex items-center gap-[14px] max-[1441px]:gap-[10px]">
+                            class="flex flex-col flex-1 gap-[24px] max-laptop:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-laptop:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex items-center gap-[14px] max-laptop:gap-[10px]">
                                 <div
-                                    class="bg-[#CBEA7B] p-[14px] max-[1441px]:p-[12px] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                    class="bg-[#CBEA7B] p-[14px] max-laptop:p-[12px] rounded-[8px] max-laptop:rounded-[6px]">
                                     <img src="./assets/icons/lifestyle-coaching.svg" alt="lifestyle-coaching"
-                                        class="w-[40px] max-[1441px]:w-[30px] h-[40px] max-[1441px]:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
+                                        class="w-[40px] max-laptop:w-[30px] h-[40px] max-laptop:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
                                 </div>
                                 <p
-                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-[1441px]:text-xl text-2xl leading-[150%]">
+                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-laptop:text-xl text-2xl leading-[150%]">
                                     Lifestyle and Behavior Coaching</p>
                             </div>
                             <p
-                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                 Achieving sustainable results requires more than just a diet plan. Our nutritionists
                                 will work with you to develop healthy habits, address emotional eating, and provide
                                 strategies to overcome obstacles along the way.</p>
                         </div>
                         <div
-                            class="flex flex-col flex-1 gap-[24px] max-[1441px]:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-[1441px]:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex items-center gap-[14px] max-[1441px]:gap-[10px]">
+                            class="flex flex-col flex-1 gap-[24px] max-laptop:gap-[20px] max-lg:gap-[16px] bg-[#F6FBE9] max-laptop:p-[40px] max-lg:p-[30px] px-[50px] py-[40px] border border-[#E5F5BD] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex items-center gap-[14px] max-laptop:gap-[10px]">
                                 <div
-                                    class="bg-[#CBEA7B] p-[14px] max-[1441px]:p-[12px] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                    class="bg-[#CBEA7B] p-[14px] max-laptop:p-[12px] rounded-[8px] max-laptop:rounded-[6px]">
                                     <img src="./assets/icons/balo.svg" alt="balo"
-                                        class="w-[40px] max-[1441px]:w-[30px] h-[40px] max-[1441px]:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
+                                        class="w-[40px] max-laptop:w-[30px] h-[40px] max-laptop:h-[30px] max-lg:h-[24px] max-lg:basis-[24px]">
                                 </div>
                                 <p
-                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-[1441px]:text-xl text-2xl leading-[150%]">
+                                    class="font-sans font-semibold text-[#262626] max-lg:text-lg max-laptop:text-xl text-2xl leading-[150%]">
                                     Nutritional Education and Workshops</p>
                             </div>
                             <p
-                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                 Expand your knowledge of nutrition through informative articles and educational
                                 workshops. Our nutritionists will equip you with the knowledge and tools to make
                                 informed choices for long-term success.</p>
@@ -297,37 +298,37 @@
         </section>
 
         <!-- Our Blogs Section -->
-        <section aria-labelledby="our-blog-heading" class="mt-[177px] max-[1441px]:mt-[100px] max-lg:mt-[50px]">
+        <section aria-labelledby="our-blog-heading" class="mt-[177px] max-laptop:mt-[100px] max-lg:mt-[50px]">
             <div
-                class="flex flex-col items-center gap-[80px] max-[1441px]:gap-[60px] max-lg:gap-[50px] px-[162px] max-[1441px]:px-[80px] max-lg:px-[16px]">
+                class="flex flex-col items-center gap-[80px] max-laptop:gap-[60px] max-lg:gap-[50px] px-[162px] max-laptop:px-[80px] max-lg:px-[16px]">
                 <div
-                    class="flex flex-col items-center gap-[10px] max-[1441px]:gap-[6px] px-[300px] max-[1441px]:px-[250px] max-lg:px-[16px]">
+                    class="flex flex-col items-center gap-[10px] max-laptop:gap-[6px] px-[300px] max-laptop:px-[250px] max-lg:px-[16px]">
                     <h2
-                        class="font-sans font-bold text-[#262626] text-[48px] max-[1441px]:text-[38px] max-lg:text-[28px] leading-[150%]">
+                        class="font-sans font-bold text-[#262626] text-[48px] max-laptop:text-[38px] max-lg:text-[28px] leading-[150%]">
                         Our Blogs</h2>
                     <p
-                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg text-center leading-[150%]">
+                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg text-center leading-[150%]">
                         Our blog is a treasure trove of informative and engaging articles written by our team of
                         nutritionists, dietitians, and wellness experts. Here's what you can expect from our blog.</p>
                 </div>
 
-                <div class="flex max-lg:flex-col gap-[30px] max-[1441px]:gap-[20px]">
-                    <div class="flex flex-col max-lg:flex-wrap flex-1 gap-[30px] max-[1441px]:gap-[20px] min-w-0">
+                <div class="flex max-lg:flex-col gap-[30px] max-laptop:gap-[20px]">
+                    <div class="flex flex-col max-lg:flex-wrap flex-1 gap-[30px] max-laptop:gap-[20px] min-w-0">
                         <!-- card-1 -->
                         <div
-                            class="flex flex-col flex-1 gap-[40px] max-lg:gap-[20px] bg-[#F6FBE9] p-[40px] max-[1441px]:p-[30px] max-lg:p-[24px] border border-[#EEF8D3] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex h-[428px] max-[1441px]:h-[336px] max-sm:h-[200px]">
+                            class="flex flex-col flex-1 gap-[40px] max-lg:gap-[20px] bg-[#F6FBE9] p-[40px] max-laptop:p-[30px] max-lg:p-[24px] border border-[#EEF8D3] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex h-[428px] max-laptop:h-[336px] max-sm:h-[200px]">
                                 <img src="./assets/images/img-our-blogs-1.png" alt="our-blogs-1"
                                     class="rounded-[12px] max-lg:rounded-[10px] w-full object-cover">
                             </div>
-                            <div class="flex flex-col gap-[30px] max-[1441px]:gap-[20px] max-lg:gap-[18px]">
-                                <div class="flex flex-col gap-[4px] max-[1441px]:gap-[2px] max-lg:gap-0">
+                            <div class="flex flex-col gap-[30px] max-laptop:gap-[20px] max-lg:gap-[18px]">
+                                <div class="flex flex-col gap-[4px] max-laptop:gap-[2px] max-lg:gap-0">
                                     <p
-                                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                         Weight Loss
                                     </p>
                                     <h3
-                                        class="font-sans font-semibold text-[#262626] text-[26px] max-[1441px]:text-[22px] max-[1441px]:text-base max-lg:text-xl leading-[150%]">
+                                        class="font-sans font-semibold text-[#262626] text-[26px] max-laptop:text-[22px] max-laptop:text-base max-lg:text-xl leading-[150%]">
                                         The Benefits of Hydration for Weight Loss
                                     </h3>
                                 </div>
@@ -336,32 +337,32 @@
                                     health.
                                 </p>
                                 <div
-                                    class="flex max-lg:flex-col justify-between gap-[20px] bg-[#FAFDF2] py-[20px] max-[1441px]:py-[16px] pr-[16px] max-[1441px]:pr-[14px] pl-[20px] max-[1441px]:pl-[16px] border border-[#EEF8D3] rounded-[12px] max-lg:rounded-[10px]">
-                                    <div class="flex items-center gap-[16px] max-[1441px]:gap-[14px] max-lg:gap-[10px]">
+                                    class="flex max-lg:flex-col justify-between gap-[20px] bg-[#FAFDF2] py-[20px] max-laptop:py-[16px] pr-[16px] max-laptop:pr-[14px] pl-[20px] max-laptop:pl-[16px] border border-[#EEF8D3] rounded-[12px] max-lg:rounded-[10px]">
+                                    <div class="flex items-center gap-[16px] max-laptop:gap-[14px] max-lg:gap-[10px]">
                                         <img src="./assets/images/img-hero-1.png" alt="img"
-                                            class="rounded-[8px] max-[1441px]:rounded-[6px] w-[60px] max-[1441px]:w-[50px] max-lg:w-[40px] h-[60px] max-[1441px]:h-[50px] max-lg:h-[40px] object-cover">
+                                            class="rounded-[8px] max-laptop:rounded-[6px] w-[60px] max-laptop:w-[50px] max-lg:w-[40px] h-[60px] max-laptop:h-[50px] max-lg:h-[40px] object-cover">
                                         <div class="flex flex-col justify-center">
                                             <p
-                                                class="font-sans font-semibold text-[#1A3129] max-lg:text-base max-[1441px]:text-lg text-xl leading-[150%]">
+                                                class="font-sans font-semibold text-[#1A3129] max-lg:text-base max-laptop:text-lg text-xl leading-[150%]">
                                                 Emily Johnson
                                             </p>
                                             <p
-                                                class="font-sans font-medium text-[#59595A] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                                class="font-sans font-medium text-[#59595A] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                                 23
                                                 May 2023 - 5 min read
                                             </p>
                                         </div>
                                     </div>
-                                    <div class="flex max-lg:justify-end items-center gap-[10px] max-[1441px]:gap-[8px]">
+                                    <div class="flex max-lg:justify-end items-center gap-[10px] max-laptop:gap-[8px]">
                                         <div
-                                            class="bg-[#F6FBE9] p-[18px] max-[1441px]:p-[14px] border border-[#EEF8D3] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                            class="bg-[#F6FBE9] p-[18px] max-laptop:p-[14px] border border-[#EEF8D3] rounded-[8px] max-laptop:rounded-[6px]">
                                             <img src="./assets/icons/heart.svg" alt="heart-icon"
-                                                class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                                                class="w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                                         </div>
                                         <div
-                                            class="bg-[#F6FBE9] p-[18px] max-[1441px]:p-[14px] border border-[#EEF8D3] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                            class="bg-[#F6FBE9] p-[18px] max-laptop:p-[14px] border border-[#EEF8D3] rounded-[8px] max-laptop:rounded-[6px]">
                                             <img src="./assets/icons/bookmark.svg" alt="bookmark-icon"
-                                                class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                                                class="w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                                         </div>
                                     </div>
                                 </div>
@@ -369,19 +370,19 @@
                         </div>
                         <!-- card-2 -->
                         <div
-                            class="flex flex-col flex-1 gap-[40px] max-lg:gap-[20px] bg-[#F6FBE9] p-[40px] max-[1441px]:p-[30px] max-lg:p-[24px] border border-[#EEF8D3] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex h-[428px] max-[1441px]:h-[336px] max-sm:h-[200px]">
+                            class="flex flex-col flex-1 gap-[40px] max-lg:gap-[20px] bg-[#F6FBE9] p-[40px] max-laptop:p-[30px] max-lg:p-[24px] border border-[#EEF8D3] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex h-[428px] max-laptop:h-[336px] max-sm:h-[200px]">
                                 <img src="./assets/images/img-our-blogs-2.png" alt="our-blogs-2"
                                     class="rounded-[12px] max-lg:rounded-[10px] w-full object-cover">
                             </div>
-                            <div class="flex flex-col gap-[30px] max-[1441px]:gap-[20px] max-lg:gap-[18px]">
-                                <div class="flex flex-col gap-[4px] max-[1441px]:gap-[2px] max-lg:gap-0">
+                            <div class="flex flex-col gap-[30px] max-laptop:gap-[20px] max-lg:gap-[18px]">
+                                <div class="flex flex-col gap-[4px] max-laptop:gap-[2px] max-lg:gap-0">
                                     <p
                                         class="font-sans font-medium text-[#333333] max-lg:text-sm max-lg:text-base text-lg leading-[150%]">
                                         Understanding Macronutrients
                                     </p>
                                     <h3
-                                        class="font-sans font-semibold text-[#262626] text-[26px] max-[1441px]:text-[22px] max-lg:text-xl leading-[150%]">
+                                        class="font-sans font-semibold text-[#262626] text-[26px] max-laptop:text-[22px] max-lg:text-xl leading-[150%]">
                                         Carbohydrates, Proteins, and Fats
                                     </h3>
                                 </div>
@@ -390,32 +391,32 @@
                                     optimal health and weight management.
                                 </p>
                                 <div
-                                    class="flex max-lg:flex-col justify-between gap-[20px] bg-[#FAFDF2] py-[20px] max-[1441px]:py-[16px] pr-[16px] max-[1441px]:pr-[14px] pl-[20px] max-[1441px]:pl-[16px] border border-[#EEF8D3] rounded-[12px] max-lg:rounded-[10px]">
-                                    <div class="flex items-center gap-[16px] max-[1441px]:gap-[14px] max-lg:gap-[10px]">
+                                    class="flex max-lg:flex-col justify-between gap-[20px] bg-[#FAFDF2] py-[20px] max-laptop:py-[16px] pr-[16px] max-laptop:pr-[14px] pl-[20px] max-laptop:pl-[16px] border border-[#EEF8D3] rounded-[12px] max-lg:rounded-[10px]">
+                                    <div class="flex items-center gap-[16px] max-laptop:gap-[14px] max-lg:gap-[10px]">
                                         <img src="./assets/images/mark-wilson.png" alt="mark-wilson"
-                                            class="rounded-[8px] max-[1441px]:rounded-[6px] w-[60px] max-[1441px]:w-[50px] max-lg:w-[40px] h-[60px] max-[1441px]:h-[50px] max-lg:h-[40px] object-cover">
+                                            class="rounded-[8px] max-laptop:rounded-[6px] w-[60px] max-laptop:w-[50px] max-lg:w-[40px] h-[60px] max-laptop:h-[50px] max-lg:h-[40px] object-cover">
                                         <div class="flex flex-col justify-center">
                                             <p
-                                                class="font-sans font-semibold text-[#1A3129] max-lg:text-base max-[1441px]:text-lg text-xl leading-[150%]">
+                                                class="font-sans font-semibold text-[#1A3129] max-lg:text-base max-laptop:text-lg text-xl leading-[150%]">
                                                 Mark Wilson
                                             </p>
                                             <p
-                                                class="font-sans font-medium text-[##59595A] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                                class="font-sans font-medium text-[##59595A] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                                 23
                                                 23 May 2023 - 5 min read
                                             </p>
                                         </div>
                                     </div>
-                                    <div class="flex max-lg:justify-end items-center gap-[10px] max-[1441px]:gap-[8px]">
+                                    <div class="flex max-lg:justify-end items-center gap-[10px] max-laptop:gap-[8px]">
                                         <div
-                                            class="bg-[#F6FBE9] p-[18px] max-[1441px]:p-[14px] border border-[#EEF8D3] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                            class="bg-[#F6FBE9] p-[18px] max-laptop:p-[14px] border border-[#EEF8D3] rounded-[8px] max-laptop:rounded-[6px]">
                                             <img src="./assets/icons/heart.svg" alt="heart-icon"
-                                                class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                                                class="w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                                         </div>
                                         <div
-                                            class="bg-[#F6FBE9] p-[18px] max-[1441px]:p-[14px] border border-[#EEF8D3] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                            class="bg-[#F6FBE9] p-[18px] max-laptop:p-[14px] border border-[#EEF8D3] rounded-[8px] max-laptop:rounded-[6px]">
                                             <img src="./assets/icons/bookmark.svg" alt="bookmark-icon"
-                                                class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                                                class="w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                                         </div>
                                     </div>
                                 </div>
@@ -423,57 +424,57 @@
                         </div>
                     </div>
 
-                    <div class="flex flex-col max-lg:flex-wrap flex-1 gap-[30px] max-[1441px]:gap-[20px] min-w-0">
+                    <div class="flex flex-col max-lg:flex-wrap flex-1 gap-[30px] max-laptop:gap-[20px] min-w-0">
                         <!-- card-3 -->
                         <div
-                            class="flex flex-col flex-1 gap-[40px] max-lg:gap-[20px] bg-[#F6FBE9] p-[40px] max-[1441px]:p-[30px] max-lg:p-[24px] border border-[#EEF8D3] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex h-[428px] max-[1441px]:h-[336px] max-sm:h-[200px]">
+                            class="flex flex-col flex-1 gap-[40px] max-lg:gap-[20px] bg-[#F6FBE9] p-[40px] max-laptop:p-[30px] max-lg:p-[24px] border border-[#EEF8D3] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex h-[428px] max-laptop:h-[336px] max-sm:h-[200px]">
                                 <img src="./assets/images/img-our-blogs-3.png" alt="our-blogs-3"
                                     class="rounded-[12px] max-lg:rounded-[10px] w-full object-cover">
                             </div>
-                            <div class="flex flex-col gap-[30px] max-[1441px]:gap-[20px] max-lg:gap-[18px]">
-                                <div class="flex flex-col gap-[4px] max-[1441px]:gap-[2px] max-lg:gap-0">
+                            <div class="flex flex-col gap-[30px] max-laptop:gap-[20px] max-lg:gap-[18px]">
+                                <div class="flex flex-col gap-[4px] max-laptop:gap-[2px] max-lg:gap-0">
                                     <p
-                                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                         Mindful Eating
                                     </p>
                                     <h3
-                                        class="font-sans font-semibold text-[#262626] text-[26px] max-[1441px]:text-[22px] max-lg:text-xl leading-[150%]">
+                                        class="font-sans font-semibold text-[#262626] text-[26px] max-laptop:text-[22px] max-lg:text-xl leading-[150%]">
                                         Cultivating a Healthy Relationship with Food
                                     </h3>
                                 </div>
                                 <p
-                                    class="font-sans font-medium text-[#4C4C4D] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-medium text-[#4C4C4D] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                     Learn how practicing mindful eating can help you develop a healthier relationship
                                     with food and improve your overall well-being.
                                 </p>
                                 <div
-                                    class="flex max-lg:flex-col justify-between gap-[20px] bg-[#FAFDF2] py-[20px] max-[1441px]:py-[16px] pr-[16px] max-[1441px]:pr-[14px] pl-[20px] max-[1441px]:pl-[16px] border border-[#EEF8D3] rounded-[12px] max-lg:rounded-[10px]">
-                                    <div class="flex items-center gap-[16px] max-[1441px]:gap-[14px] max-lg:gap-[10px]">
+                                    class="flex max-lg:flex-col justify-between gap-[20px] bg-[#FAFDF2] py-[20px] max-laptop:py-[16px] pr-[16px] max-laptop:pr-[14px] pl-[20px] max-laptop:pl-[16px] border border-[#EEF8D3] rounded-[12px] max-lg:rounded-[10px]">
+                                    <div class="flex items-center gap-[16px] max-laptop:gap-[14px] max-lg:gap-[10px]">
                                         <img src="./assets/images/sarah-thompson.png" alt="sarah-thompson"
-                                            class="rounded-[8px] max-[1441px]:rounded-[6px] w-[60px] max-[1441px]:w-[50px] max-lg:w-[40px] h-[60px] max-[1441px]:h-[50px] max-lg:h-[40px] object-cover">
+                                            class="rounded-[8px] max-laptop:rounded-[6px] w-[60px] max-laptop:w-[50px] max-lg:w-[40px] h-[60px] max-laptop:h-[50px] max-lg:h-[40px] object-cover">
                                         <div class="flex flex-col justify-center">
                                             <p
-                                                class="font-sans font-semibold text-[#1A3129] max-lg:text-base max-[1441px]:text-lg text-xl leading-[150%]">
+                                                class="font-sans font-semibold text-[#1A3129] max-lg:text-base max-laptop:text-lg text-xl leading-[150%]">
                                                 Sarah Thompson
                                             </p>
                                             <p
-                                                class="font-sans font-medium text-[##59595A] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                                class="font-sans font-medium text-[##59595A] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                                 23
                                                 May 2023 - 5 min read
                                             </p>
                                         </div>
                                     </div>
-                                    <div class="flex max-lg:justify-end items-center gap-[10px] max-[1441px]:gap-[8px]">
+                                    <div class="flex max-lg:justify-end items-center gap-[10px] max-laptop:gap-[8px]">
                                         <div
-                                            class="bg-[#F6FBE9] p-[18px] max-[1441px]:p-[14px] border border-[#EEF8D3] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                            class="bg-[#F6FBE9] p-[18px] max-laptop:p-[14px] border border-[#EEF8D3] rounded-[8px] max-laptop:rounded-[6px]">
                                             <img src="./assets/icons/heart.svg" alt="heart-icon"
-                                                class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                                                class="w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                                         </div>
                                         <div
-                                            class="bg-[#F6FBE9] p-[18px] max-[1441px]:p-[14px] border border-[#EEF8D3] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                            class="bg-[#F6FBE9] p-[18px] max-laptop:p-[14px] border border-[#EEF8D3] rounded-[8px] max-laptop:rounded-[6px]">
                                             <img src="./assets/icons/bookmark.svg" alt="bookmark-icon"
-                                                class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                                                class="w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                                         </div>
                                     </div>
                                 </div>
@@ -481,54 +482,54 @@
                         </div>
                         <!-- card-4 -->
                         <div
-                            class="flex flex-col flex-1 gap-[40px] max-lg:gap-[20px] bg-[#F6FBE9] p-[40px] max-[1441px]:p-[30px] max-lg:p-[24px] border border-[#EEF8D3] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex h-[428px] max-[1441px]:h-[336px] max-sm:h-[200px]">
+                            class="flex flex-col flex-1 gap-[40px] max-lg:gap-[20px] bg-[#F6FBE9] p-[40px] max-laptop:p-[30px] max-lg:p-[24px] border border-[#EEF8D3] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex h-[428px] max-laptop:h-[336px] max-sm:h-[200px]">
                                 <img src="./assets/images/img-our-blogs-4.png" alt="our-blogs-4"
                                     class="rounded-[12px] max-lg:rounded-[10px] w-full object-cover">
                             </div>
-                            <div class="flex flex-col gap-[30px] max-[1441px]:gap-[20px] max-lg:gap-[18px]">
-                                <div class="flex flex-col gap-[4px] max-[1441px]:gap-[2px] max-lg:gap-0">
+                            <div class="flex flex-col gap-[30px] max-laptop:gap-[20px] max-lg:gap-[18px]">
+                                <div class="flex flex-col gap-[4px] max-laptop:gap-[2px] max-lg:gap-0">
                                     <p
-                                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                         Healthy Snacks on the Go
                                     </p>
                                     <h3
-                                        class="font-sans font-semibold text-[#262626] text-[26px] max-[1441px]:text-[22px] max-lg:text-xl leading-[150%]">
+                                        class="font-sans font-semibold text-[#262626] text-[26px] max-laptop:text-[22px] max-lg:text-xl leading-[150%]">
                                         Quick and Nutritious Options
                                     </h3>
                                 </div>
                                 <p
-                                    class="font-sans font-medium text-[#4C4C4D] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-medium text-[#4C4C4D] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                     Explore a variety of convenient and healthy snack ideas to keep you fueled
                                     throughout the day.
                                 </p>
                                 <div
-                                    class="flex max-lg:flex-col justify-between gap-[20px] bg-[#FAFDF2] py-[20px] max-[1441px]:py-[16px] pr-[16px] max-[1441px]:pr-[14px] pl-[20px] max-[1441px]:pl-[16px] border border-[#EEF8D3] rounded-[12px] max-lg:rounded-[10px]">
-                                    <div class="flex items-center gap-[16px] max-[1441px]:gap-[14px] max-lg:gap-[10px]">
+                                    class="flex max-lg:flex-col justify-between gap-[20px] bg-[#FAFDF2] py-[20px] max-laptop:py-[16px] pr-[16px] max-laptop:pr-[14px] pl-[20px] max-laptop:pl-[16px] border border-[#EEF8D3] rounded-[12px] max-lg:rounded-[10px]">
+                                    <div class="flex items-center gap-[16px] max-laptop:gap-[14px] max-lg:gap-[10px]">
                                         <img src="./assets/images/emily-johnson.png" alt="emily-johnson"
-                                            class="rounded-[8px] max-[1441px]:rounded-[6px] w-[60px] max-[1441px]:w-[50px] max-lg:w-[40px] h-[60px] max-[1441px]:h-[50px] max-lg:h-[40px] object-cover">
+                                            class="rounded-[8px] max-laptop:rounded-[6px] w-[60px] max-laptop:w-[50px] max-lg:w-[40px] h-[60px] max-laptop:h-[50px] max-lg:h-[40px] object-cover">
                                         <div class="flex flex-col justify-center">
                                             <p
-                                                class="font-sans font-semibold text-[#1A3129] max-lg:text-base max-[1441px]:text-lg text-xl leading-[150%]">
+                                                class="font-sans font-semibold text-[#1A3129] max-lg:text-base max-laptop:text-lg text-xl leading-[150%]">
                                                 Emily Johnson
                                             </p>
                                             <p
-                                                class="font-sans font-medium text-[##59595A] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                                class="font-sans font-medium text-[##59595A] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                                 23
                                                 May 2023 - 5 min read
                                             </p>
                                         </div>
                                     </div>
-                                    <div class="flex max-lg:justify-end items-center gap-[10px] max-[1441px]:gap-[8px]">
+                                    <div class="flex max-lg:justify-end items-center gap-[10px] max-laptop:gap-[8px]">
                                         <div
-                                            class="bg-[#F6FBE9] p-[18px] max-[1441px]:p-[14px] border border-[#EEF8D3] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                            class="bg-[#F6FBE9] p-[18px] max-laptop:p-[14px] border border-[#EEF8D3] rounded-[8px] max-laptop:rounded-[6px]">
                                             <img src="./assets/icons/heart.svg" alt="heart-icon"
-                                                class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                                                class="w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                                         </div>
                                         <div
-                                            class="bg-[#F6FBE9] p-[18px] max-[1441px]:p-[14px] border border-[#EEF8D3] rounded-[8px] max-[1441px]:rounded-[6px]">
+                                            class="bg-[#F6FBE9] p-[18px] max-laptop:p-[14px] border border-[#EEF8D3] rounded-[8px] max-laptop:rounded-[6px]">
                                             <img src="./assets/icons/bookmark.svg" alt="bookmark-icon"
-                                                class="w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                                                class="w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                                         </div>
                                     </div>
                                 </div>
@@ -540,116 +541,116 @@
         </section>
 
         <!-- Our Testimonials Section-->
-        <section aria-labelledby="our-blog-heading" class="mt-[150px] max-[1441px]:mt-[100px] max-lg:mt-[50px]">
+        <section aria-labelledby="our-Testimonials-heading" class="mt-[150px] max-laptop:mt-[100px] max-lg:mt-[50px]">
             <div
-                class="flex flex-col gap-[80px] max-[1441px]:gap-[60px] max-lg:gap-[50px] px-[162px] max-[1441px]:px-[80px] max-lg:px-[16px]">
+                class="flex flex-col gap-[80px] max-laptop:gap-[60px] max-lg:gap-[50px] px-[162px] max-laptop:px-[80px] max-lg:px-[16px]">
                 <div
-                    class="flex flex-col items-center gap-[10px] max-[1441px]:gap-[6px] px-[300px] max-[1441px]:px-[250px] max-lg:px-[16px]">
+                    class="flex flex-col items-center gap-[10px] max-laptop:gap-[6px] px-[300px] max-laptop:px-[250px] max-lg:px-[16px]">
                     <h2
-                        class="font-sans font-bold text-[#262626] text-[48px] max-[1441px]:text-[38px] max-lg:text-[28px] leading-[150%]">
+                        class="font-sans font-bold text-[#262626] text-[48px] max-laptop:text-[38px] max-lg:text-[28px] leading-[150%]">
                         Our Testimonials
                     </h2>
                     <p
-                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg text-center leading-[150%]">
+                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg text-center leading-[150%]">
                         Our satisfied clients share their success stories and experiences on their journey to better
                         health and well-being.
                     </p>
                 </div>
 
-                <div class="flex flex-col gap-[50px] max-[1441px]:gap-[40px] max-lg:gap-[30px]">
+                <div class="flex flex-col gap-[50px] max-laptop:gap-[40px] max-lg:gap-[30px]">
                     <div class="flex gap-[20px]">
                         <!-- card-1 -->
-                        <div class="bg-[#FAFDF2] border border-[#EEF8D3] rounded-[12px] max-[1441px]:rounded-[10px]">
+                        <div class="bg-[#FAFDF2] border border-[#EEF8D3] rounded-[12px] max-laptop:rounded-[10px]">
                             <div
-                                class="flex flex-col gap-[50px] max-lg:gap-[40px] p-[40px] max-[1441px]:p-[30px] max-lg:p-[24px] rounded-[16px]">
+                                class="flex flex-col gap-[50px] max-lg:gap-[40px] p-[40px] max-laptop:p-[30px] max-lg:p-[24px] rounded-[16px]">
                                 <img src="./assets/icons/quote.svg" alt="quote"
-                                    class="w-[40px] max-[1441px]:w-[34px] h-[40px] max-[1441px]:h-[34px]">
+                                    class="w-[40px] max-laptop:w-[34px] h-[40px] max-laptop:h-[34px]">
                                 <p
-                                    class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                     I can't thank Nutritionist enough for their personalized nutrition coaching. It has
                                     completely transformed my approach to food and helped me shed those extra pounds.
                                     Highly recommended!
                                 </p>
                             </div>
                             <div
-                                class="flex items-center gap-[12px] max-[1441px]:gap-[10px] bg-[#F6FBE9] px-[40px] max-[1441px]:px-[30px] max-lg:px-[24px] py-[30px] max-[1441px]:py-[20px] max-lg:py-[18px]">
+                                class="flex items-center gap-[12px] max-laptop:gap-[10px] bg-[#F6FBE9] px-[40px] max-laptop:px-[30px] max-lg:px-[24px] py-[30px] max-laptop:py-[20px] max-lg:py-[18px]">
                                 <img src="./assets/images/jennifer-anderson.png" alt="jennifer-anderson"
-                                    class="rounded-[8px] max-[1441px]:rounded-[6px] w-[60px] max-[1441px]:w-[50px] max-lg:w-[40px] h-[60px] max-[1441px]:h-[50px] max-lg:h-[40px] object-cover">
+                                    class="rounded-[8px] max-laptop:rounded-[6px] w-[60px] max-laptop:w-[50px] max-lg:w-[40px] h-[60px] max-laptop:h-[50px] max-lg:h-[40px] object-cover">
                                 <p
-                                    class="font-sans font-semibold text-[#1A3129] max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-semibold text-[#1A3129] max-laptop:text-base text-lg leading-[150%]">
                                     Jennifer
                                     Anderson</p>
                             </div>
                         </div>
                         <!-- card-2 -->
                         <div
-                            class="max-sm:hidden bg-[#FAFDF2] border border-[#EEF8D3] rounded-[12px] max-[1441px]:rounded-[10px]">
+                            class="max-sm:hidden bg-[#FAFDF2] border border-[#EEF8D3] rounded-[12px] max-laptop:rounded-[10px]">
                             <div
-                                class="flex flex-col gap-[50px] max-lg:gap-[40px] p-[40px] max-[1441px]:p-[30px] max-lg:p-[24px] rounded-[16px]">
+                                class="flex flex-col gap-[50px] max-lg:gap-[40px] p-[40px] max-laptop:p-[30px] max-lg:p-[24px] rounded-[16px]">
                                 <img src="./assets/icons/quote.svg" alt="quote"
-                                    class="w-[40px] max-[1441px]:w-[34px] h-[40px] max-[1441px]:h-[34px]">
+                                    class="w-[40px] max-laptop:w-[34px] h-[40px] max-laptop:h-[34px]">
                                 <p
-                                    class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                     Nutritionist has been a game-changer for me. The expert guidance and support I
                                     received from their team made my weight loss journey so much easier. Thank you!
                                 </p>
                             </div>
                             <div
-                                class="flex items-center gap-[12px] max-[1441px]:gap-[10px] bg-[#F6FBE9] px-[40px] max-[1441px]:px-[30px] max-lg:px-[24px] py-[30px] max-[1441px]:py-[20px] max-lg:py-[18px]">
+                                class="flex items-center gap-[12px] max-laptop:gap-[10px] bg-[#F6FBE9] px-[40px] max-laptop:px-[30px] max-lg:px-[24px] py-[30px] max-laptop:py-[20px] max-lg:py-[18px]">
                                 <img src="./assets/images/robert-johnson.png" alt="robert-johnson"
-                                    class="rounded-[8px] max-[1441px]:rounded-[6px] w-[60px] max-[1441px]:w-[50px] max-lg:w-[40px] h-[60px] max-[1441px]:h-[50px] max-lg:h-[40px] object-cover">
+                                    class="rounded-[8px] max-laptop:rounded-[6px] w-[60px] max-laptop:w-[50px] max-lg:w-[40px] h-[60px] max-laptop:h-[50px] max-lg:h-[40px] object-cover">
                                 <p
-                                    class="font-sans font-semibold text-[#1A3129] max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-semibold text-[#1A3129] max-laptop:text-base text-lg leading-[150%]">
                                     Robert Johnson
                                 </p>
                             </div>
                         </div>
                         <!-- card-3 -->
                         <div
-                            class="max-lg:hidden bg-[#FAFDF2] border border-[#EEF8D3] rounded-[12px] max-[1441px]:rounded-[10px]">
+                            class="max-lg:hidden bg-[#FAFDF2] border border-[#EEF8D3] rounded-[12px] max-laptop:rounded-[10px]">
                             <div
-                                class="flex flex-col gap-[50px] max-lg:gap-[40px] p-[40px] max-[1441px]:p-[30px] max-lg:p-[24px] rounded-[16px]">
+                                class="flex flex-col gap-[50px] max-lg:gap-[40px] p-[40px] max-laptop:p-[30px] max-lg:p-[24px] rounded-[16px]">
                                 <img src="./assets/icons/quote.svg" alt="quote"
-                                    class="w-[40px] max-[1441px]:w-[34px] h-[40px] max-[1441px]:h-[34px]">
+                                    class="w-[40px] max-laptop:w-[34px] h-[40px] max-laptop:h-[34px]">
                                 <p
-                                    class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                     I had struggled with my weight for years until I found Nutritionist. Their
                                     personalized approach and tailored nutrition plan made all the difference. I've
                                     never felt better!
                                 </p>
                             </div>
                             <div
-                                class="flex items-center gap-[12px] max-[1441px]:gap-[10px] bg-[#F6FBE9] px-[40px] max-[1441px]:px-[30px] max-lg:px-[24px] py-[30px] max-[1441px]:py-[20px] max-lg:py-[18px]">
+                                class="flex items-center gap-[12px] max-laptop:gap-[10px] bg-[#F6FBE9] px-[40px] max-laptop:px-[30px] max-lg:px-[24px] py-[30px] max-laptop:py-[20px] max-lg:py-[18px]">
                                 <img src="./assets/images/emily-davis.png" alt="emily-davis"
-                                    class="rounded-[8px] max-[1441px]:rounded-[6px] w-[60px] max-[1441px]:w-[50px] max-lg:w-[40px] h-[60px] max-[1441px]:h-[50px] max-lg:h-[40px] object-cover">
+                                    class="rounded-[8px] max-laptop:rounded-[6px] w-[60px] max-laptop:w-[50px] max-lg:w-[40px] h-[60px] max-laptop:h-[50px] max-lg:h-[40px] object-cover">
                                 <p
-                                    class="font-sans font-semibold text-[#1A3129] max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-semibold text-[#1A3129] max-laptop:text-base text-lg leading-[150%]">
                                     Emily Davis
                                 </p>
                             </div>
                         </div>
                     </div>
-                    <div class="flex justify-center items-center gap-[30px] max-[1441px]:gap-[20px]">
+                    <div class="flex justify-center items-center gap-[30px] max-laptop:gap-[20px]">
                         <span
-                            class="bg-[#F6FBE9] p-[12px] max-[1441px]:p-[10px] border border-[#EEF8D3] rounded-[8px] max-[1441px]:rounded-[6px]">
+                            class="bg-[#F6FBE9] hover:opacity-[.8] p-[12px] max-laptop:p-[10px] border border-[#EEF8D3] rounded-[8px] max-laptop:rounded-[6px] cursor-pointer hover:cusor-pointer">
                             <div class="flex justify-center items-center w-[34px] h-[34px]">
                                 <img src="./assets/icons/chevron-left.svg" alt="chevron-left">
                             </div>
                         </span>
                         <div class="flex gap-[4px]">
                             <span
-                                class="bg-[#356554] rounded-[50%] w-[8px] max-[1441px]:w-[7px] h-[8px] max-[1441px]:h-[7px]"></span>
+                                class="bg-[#356554] hover:opacity-[.8] rounded-[50%] w-[8px] max-laptop:w-[7px] h-[8px] max-laptop:h-[7px] cursor-pointer hover:cusor-pointer"></span>
                             <span
-                                class="bg-[#E5F5BD] rounded-[50%] w-[8px] max-[1441px]:w-[7px] h-[8px] max-[1441px]:h-[7px]"></span>
+                                class="bg-[#E5F5BD] hover:bg-[#356554] rounded-[50%] w-[8px] max-laptop:w-[7px] h-[8px] max-laptop:h-[7px] cursor-pointer hover:cusor-pointer"></span>
                             <span
-                                class="bg-[#E5F5BD] rounded-[50%] w-[8px] max-[1441px]:w-[7px] h-[8px] max-[1441px]:h-[7px]"></span>
+                                class="bg-[#E5F5BD] hover:bg-[#356554] rounded-[50%] w-[8px] max-laptop:w-[7px] h-[8px] max-laptop:h-[7px] cursor-pointer hover:cusor-pointer"></span>
                             <span
-                                class="bg-[#E5F5BD] rounded-[50%] w-[8px] max-[1441px]:w-[7px] h-[8px] max-[1441px]:h-[7px]"></span>
+                                class="bg-[#E5F5BD] hover:bg-[#356554] rounded-[50%] w-[8px] max-laptop:w-[7px] h-[8px] max-laptop:h-[7px] cursor-pointer hover:cusor-pointer"></span>
                             <span
-                                class="bg-[#E5F5BD] rounded-[50%] w-[8px] max-[1441px]:w-[7px] h-[8px] max-[1441px]:h-[7px]"></span>
+                                class="bg-[#E5F5BD] hover:bg-[#356554] rounded-[50%] w-[8px] max-laptop:w-[7px] h-[8px] max-laptop:h-[7px] cursor-pointer hover:cusor-pointer"></span>
                         </div>
                         <span
-                            class="bg-[#F6FBE9] p-[12px] max-[1441px]:p-[10px] border border-[#EEF8D3] rounded-[8px] max-[1441px]:rounded-[6px]">
+                            class="bg-[#F6FBE9] hover:opacity-[.8] p-[12px] max-laptop:p-[10px] border border-[#EEF8D3] rounded-[8px] max-laptop:rounded-[6px] cursor-pointer hover:cusor-pointer">
                             <div class="flex justify-center items-center w-[34px] h-[34px]">
                                 <img src="./assets/icons/chevron-right.svg" alt="chevron-right">
                             </div>
@@ -660,125 +661,125 @@
         </section>
 
         <!-- Our Pricing Section -->
-        <section aria-labelledby="our-blog-heading" class="mt-[177px] max-[1441px]:mt-[100px] max-lg:mt-[50px]">
+        <section aria-labelledby="our-Pricing-heading" class="mt-[177px] max-laptop:mt-[100px] max-lg:mt-[50px]">
             <div
-                class="flex flex-col gap-[80px] max-[1441px]:gap-[60px] max-lg:gap-[50px] px-[162px] max-[1441px]:px-[80px] max-lg:px-[16px]">
+                class="flex flex-col gap-[80px] max-laptop:gap-[60px] max-lg:gap-[50px] px-[162px] max-laptop:px-[80px] max-lg:px-[16px]">
                 <div
-                    class="flex flex-col items-center gap-[10px] max-[1441px]:gap-[6px] px-[300px] max-[1441px]:px-[250px] max-lg:px-[16px]">
+                    class="flex flex-col items-center gap-[10px] max-laptop:gap-[6px] px-[300px] max-laptop:px-[250px] max-lg:px-[16px]">
                     <h2
-                        class="font-sans font-bold text-[#262626] text-[48px] max-[1441px]:text-[38px] max-lg:text-[28px] leading-[150%]">
+                        class="font-sans font-bold text-[#262626] text-[48px] max-laptop:text-[38px] max-lg:text-[28px] leading-[150%]">
                         Our Testimonials
                     </h2>
                     <p
-                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-[1441px]:text-base text-lg text-center leading-[150%]">
+                        class="font-sans font-medium text-[#333333] max-lg:text-sm max-laptop:text-base text-lg text-center leading-[150%]">
                         Our satisfied clients share their success stories and experiences on their journey to better
                         health and well-being.
                     </p>
                 </div>
 
-                <div class="flex flex-col gap-[50px] max-[1441px]:gap-[40px] max-lg:gap-[30px]">
-                    <div class="flex flex-col items-center gap-[14px] max-[1441px]:gap-[10px]">
+                <div class="flex flex-col gap-[50px] max-laptop:gap-[40px] max-lg:gap-[30px]">
+                    <div class="flex flex-col items-center gap-[14px] max-laptop:gap-[10px]">
                         <div class="flex p-[10px] border border-[#DCF1A7] rounded-[8px]">
                             <span
-                                class="bg-[#234338] px-[24px] py-[10px] rounded-[6px] font-sans font-semibold text-[#FFFFFF] max-[1441px]:text-sm text-lg leading-[150%]">Monthly</span>
+                                class="bg-[#234338] hover:opacity-[.8] px-[24px] py-[10px] rounded-[6px] font-sans font-semibold text-[#FFFFFF] max-laptop:text-sm text-lg leading-[150%] cursor-pointer select-none">Monthly</span>
                             <span
-                                class="px-[24px] py-[10px] font-sans font-semibold text-[#4C4C4C] max-[1441px]:text-sm text-lg leading-[150%]">Yearly</span>
+                                class="hover:bg-[#234338] px-[24px] py-[10px] rounded-[6px] font-sans font-semibold text-[#4C4C4C] hover:text-[#FFFFFF] max-laptop:text-sm text-lg leading-[150%] cursor-pointer select-none">Yearly</span>
                         </div>
-                        <p class="font-sans font-medium text-[#4C4C4D] max-[1441px]:text-base text-lg leading-[150%]">
+                        <p class="font-sans font-medium text-[#4C4C4D] max-laptop:text-base text-lg leading-[150%]">
                             Save 50% on Yearly</p>
                     </div>
                     <div class="flex flex-wrap gap-[30px] max-lg:gap-[20]px">
                         <!-- card-1 -->
                         <div
-                            class="flex flex-col flex-1 gap-[40px] max-[1441px]:gap-[30px] max-lg:gap-[24px] bg-[#F6FBE9] p-[50px] max-[1441px]:p-[40px] max-lg:p-[30px] border border-[#EEF8D3] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex flex-col gap-[2px] max-[1441px]:gap-0">
+                            class="flex flex-col flex-1 gap-[40px] max-laptop:gap-[30px] max-lg:gap-[24px] bg-[#F6FBE9] p-[50px] max-laptop:p-[40px] max-lg:p-[30px] border border-[#EEF8D3] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex flex-col gap-[2px] max-laptop:gap-0">
                                 <h3
-                                    class="font-sans font-semibold text-[#262626] text-[30px] max-[1441px]:text-[24px] max-lg:text-[22px] leading-[150%]">
+                                    class="font-sans font-semibold text-[#262626] text-[30px] max-laptop:text-[24px] max-lg:text-[22px] leading-[150%]">
                                     Basic Plan
                                 </h3>
                                 <p
-                                    class="font-sans font-medium text-[#4C4C4D] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-medium text-[#4C4C4D] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                     Up to 50% off on
                                     Yearly Plan</p>
                             </div>
                             <p
-                                class="font-medium text-[#262626] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                class="font-medium text-[#262626] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                 Get
                                 started on your health
                                 journey with our Basic Plan. It includes personalized
                                 nutrition coaching, access to our app, meal planning assistance, and email support.</p>
-                            <div class="flex flex-col gap-[33px] max-[1441px]:gap-[24px]">
-                                <div class="flex items-center gap-[4px] max-[1441px]:gap-[2px]">
+                            <div class="flex flex-col gap-[33px] max-laptop:gap-[24px]">
+                                <div class="flex items-center gap-[4px] max-laptop:gap-[2px]">
                                     <span
-                                        class="font-sans font-bold text-[#2C5446] text-[50px] max-[1441px]:text-[40px] leading-[88%]">$49</span>
+                                        class="font-sans font-bold text-[#2C5446] text-[50px] max-laptop:text-[40px] leading-[88%]">$49</span>
                                     <span
-                                        class="font-medium text-[#333333] max-[1441px]:text-base text-lg leading-[150%]">/month</span>
+                                        class="font-medium text-[#333333] max-laptop:text-base text-lg leading-[150%]">/month</span>
                                 </div>
                                 <div
-                                    class="bg-[#CBEA7B] px-[41px] max-[1441px]:px-[24px] py-[18px] max-[1441px]:py-[14px] rounded-[8px] max-[1441px]:rounded-[6px] font-sans font-semibold text-[#262626] max-[1441px]:text-sm text-lg text-center">
+                                    class="bg-[#CBEA7B] hover:opacity-[.8] px-[41px] max-laptop:px-[24px] py-[18px] max-laptop:py-[14px] rounded-[8px] max-laptop:rounded-[6px] font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg text-center cursor-pointer select-none">
                                     Choose Plan
                                 </div>
                             </div>
                         </div>
                         <!-- card-2 -->
                         <div
-                            class="flex flex-col flex-1 gap-[40px] max-[1441px]:gap-[30px] max-lg:gap-[24px] bg-[#F6FBE9] p-[50px] max-[1441px]:p-[40px] max-lg:p-[30px] border border-[#EEF8D3] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex flex-col gap-[2px] max-[1441px]:gap-0">
+                            class="flex flex-col flex-1 gap-[40px] max-laptop:gap-[30px] max-lg:gap-[24px] bg-[#F6FBE9] p-[50px] max-laptop:p-[40px] max-lg:p-[30px] border border-[#EEF8D3] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex flex-col gap-[2px] max-laptop:gap-0">
                                 <h3
-                                    class="font-sans font-semibold text-[#262626] text-[30px] max-[1441px]:text-[24px] max-lg:text-[22px] leading-[150%]">
+                                    class="font-sans font-semibold text-[#262626] text-[30px] max-laptop:text-[24px] max-lg:text-[22px] leading-[150%]">
                                     Premium Plan
                                 </h3>
                                 <p
-                                    class="font-sans font-medium text-[#4C4C4D] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-medium text-[#4C4C4D] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                     Up to 50% off on
                                     Yearly Plan</p>
                             </div>
                             <p
-                                class="font-medium text-[#262626] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                class="font-medium text-[#262626] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                 Upgrade to our Premium Plan for enhanced features. In addition to the Basic Plan, you'll
                                 receive video consultations, priority support, and personalized recipe recommendations.
                             </p>
-                            <div class="flex flex-col gap-[33px] max-[1441px]:gap-[24px]">
-                                <div class="flex items-center gap-[4px] max-[1441px]:gap-[2px]">
+                            <div class="flex flex-col gap-[33px] max-laptop:gap-[24px]">
+                                <div class="flex items-center gap-[4px] max-laptop:gap-[2px]">
                                     <span
-                                        class="font-sans font-bold text-[#2C5446] text-[50px] max-[1441px]:text-[40px] leading-[88%]">$79</span>
+                                        class="font-sans font-bold text-[#2C5446] text-[50px] max-laptop:text-[40px] leading-[88%]">$79</span>
                                     <span
-                                        class="font-medium text-[#333333] max-[1441px]:text-base text-lg leading-[150%]">/month</span>
+                                        class="font-medium text-[#333333] max-laptop:text-base text-lg leading-[150%]">/month</span>
                                 </div>
                                 <div
-                                    class="bg-[#CBEA7B] px-[41px] max-[1441px]:px-[24px] py-[18px] max-[1441px]:py-[14px] rounded-[8px] max-[1441px]:rounded-[6px] font-sans font-semibold text-[#262626] max-[1441px]:text-sm text-lg text-center">
+                                    class="bg-[#CBEA7B] hover:opacity-[.8] px-[41px] max-laptop:px-[24px] py-[18px] max-laptop:py-[14px] rounded-[8px] max-laptop:rounded-[6px] font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg text-center cursor-pointer select-none">
                                     Choose Plan
                                 </div>
                             </div>
                         </div>
                         <!-- card-3 -->
                         <div
-                            class="flex flex-col flex-1 gap-[40px] max-[1441px]:gap-[30px] max-lg:gap-[24px] bg-[#F6FBE9] p-[50px] max-[1441px]:p-[40px] max-lg:p-[30px] border border-[#EEF8D3] rounded-[12px] max-[1441px]:rounded-[10px] min-w-0 max-lg:basis-full">
-                            <div class="flex flex-col gap-[2px] max-[1441px]:gap-0">
+                            class="flex flex-col flex-1 gap-[40px] max-laptop:gap-[30px] max-lg:gap-[24px] bg-[#F6FBE9] p-[50px] max-laptop:p-[40px] max-lg:p-[30px] border border-[#EEF8D3] rounded-[12px] max-laptop:rounded-[10px] min-w-0 max-lg:basis-full">
+                            <div class="flex flex-col gap-[2px] max-laptop:gap-0">
                                 <h3
-                                    class="font-sans font-semibold text-[#262626] text-[30px] max-[1441px]:text-[24px] max-lg:text-[22px] leading-[150%]">
+                                    class="font-sans font-semibold text-[#262626] text-[30px] max-laptop:text-[24px] max-lg:text-[22px] leading-[150%]">
                                     Ultimate Plan
                                 </h3>
                                 <p
-                                    class="font-sans font-medium text-[#4C4C4D] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                    class="font-sans font-medium text-[#4C4C4D] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                     Up to 50% off on
                                     Yearly Plan</p>
                             </div>
                             <p
-                                class="font-medium text-[#262626] max-lg:text-sm max-[1441px]:text-base text-lg leading-[150%]">
+                                class="font-medium text-[#262626] max-lg:text-sm max-laptop:text-base text-lg leading-[150%]">
                                 Experience the full benefits of personalized nutrition coaching with our Ultimate Plan.
                                 Enjoy all the features of the Premium Plan, along with 24/7 chat support and exclusive
                                 workshops.
                             </p>
-                            <div class="flex flex-col gap-[33px] max-[1441px]:gap-[24px]">
-                                <div class="flex items-center gap-[4px] max-[1441px]:gap-[2px]">
+                            <div class="flex flex-col gap-[33px] max-laptop:gap-[24px]">
+                                <div class="flex items-center gap-[4px] max-laptop:gap-[2px]">
                                     <span
-                                        class="font-sans font-bold text-[#2C5446] text-[50px] max-[1441px]:text-[40px] leading-[88%]">$99</span>
+                                        class="font-sans font-bold text-[#2C5446] text-[50px] max-laptop:text-[40px] leading-[88%]">$99</span>
                                     <span
-                                        class="font-medium text-[#333333] max-[1441px]:text-base text-lg leading-[150%]">/month</span>
+                                        class="font-medium text-[#333333] max-laptop:text-base text-lg leading-[150%]">/month</span>
                                 </div>
                                 <div
-                                    class="bg-[#CBEA7B] px-[41px] max-[1441px]:px-[24px] py-[18px] max-[1441px]:py-[14px] rounded-[8px] max-[1441px]:rounded-[6px] font-sans font-semibold text-[#262626] max-[1441px]:text-sm text-lg text-center">
+                                    class="bg-[#CBEA7B] hover:opacity-[.8] px-[41px] max-laptop:px-[24px] py-[18px] max-laptop:py-[14px] rounded-[8px] max-laptop:rounded-[6px] font-sans font-semibold text-[#262626] max-laptop:text-sm text-lg text-center cursor-pointer select-none">
                                     Choose Plan
                                 </div>
                             </div>
@@ -790,19 +791,19 @@
     </main>
 
     <!-- Footer -->
-    <footer class="mt-[150px] max-[1441px]:mt-[100px] max-lg:mt-[50px]">
+    <footer class="mt-[150px] max-laptop:mt-[100px] max-lg:mt-[50px]">
         <div
-            class="flex flex-col gap-[50px] max-[1441px]:gap-[40px] bg-[#1A3129] px-[162px] max-[1441px]:px-[80px] max-lg:px-[16px] py-[50px] border border-[#262626]">
+            class="flex flex-col gap-[50px] max-laptop:gap-[40px] bg-[#1A3129] px-[162px] max-laptop:px-[80px] max-lg:px-[16px] py-[50px] border border-[#262626]">
             <div class="flex justify-between">
-                <a href="./index.html" class="flex items-center gap-1">
+                <a href="./index.html" class="flex items-center gap-1 cursor-pointer select-none">
                     <img src="./assets/images/logo.svg" alt="logo"
-                        class="w-[45px] max-[1441px]:w-[30px] h-[45px] max-[1441px]:h-[30px]">
-                    <span class="font-sans font-semibold text-[#FFFFFF] max-[1441px]:text-sm text-base">
+                        class="w-[45px] max-laptop:w-[30px] h-[45px] max-laptop:h-[30px]">
+                    <span class="font-sans font-semibold text-[#FFFFFF] max-laptop:text-sm text-base">
                         Nutritionist
                     </span>
                 </a>
                 <nav aria-label="Main Navigation"
-                    class="hidden md:flex items-center gap-[26px] max-[1441px]:gap-[16px] font-sans font-semibold max-[1441px]:text-sm text-lg leading-[150%]">
+                    class="hidden md:flex items-center gap-[26px] max-laptop:gap-[16px] font-sans font-semibold max-laptop:text-sm text-lg leading-[150%] select-none">
                     <a href="./index.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Home</a>
                     <a href="./pages/about.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">About</a>
                     <a href="./pages/team.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Team</a>
@@ -810,20 +811,20 @@
                     <a href="./pages/pricing.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Pricing</a>
                     <a href="./pages/blog.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Blog</a>
                 </nav>
-                <div class="flex items-center gap-[20px] max-[1441px]:gap-[14px] max-lg:gap-[6px] max-lg:text-base">
-                    <span
-                        class="font-sans font-semibold text-[#FFFFFF] max-[1441px]:text-base text-lg leading-[150%]">Got
+                <div class="flex items-center gap-[20px] max-laptop:gap-[14px] max-lg:gap-[6px] max-lg:text-base">
+                    <span class="font-sans font-semibold text-[#FFFFFF] max-laptop:text-base text-lg leading-[150%]">Got
                         To Top</span>
-                    <span class="bg-[#234338] p-[14px] max-[1441px]:p-[12px] rounded-[73px]">
+                    <a href="#header"
+                        class="bg-[#234338] hover:opacity-[.8] p-[14px] max-laptop:p-[12px] rounded-[73px] cursor-pointer select-none">
                         <div class="flex justify-center items-center w-[34px] h-[34px]">
                             <img src="./assets/icons/arrow-top.svg" alt="arrow-top">
                         </div>
-                    </span>
+                    </a>
                 </div>
             </div>
             <!-- Nav Mobile -->
             <nav aria-label="Mobile Footer Navigation"
-                class="lg:hidden flex flex-wrap gap-x-[24px] gap-y-[14px] font-sans font-medium text-base leading-[150%]">
+                class="lg:hidden flex flex-wrap gap-x-[24px] gap-y-[14px] font-sans font-medium text-base leading-[150%] select-none">
                 <a href="./index.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Home</a>
                 <a href="./pages/about.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">About</a>
                 <a href="./pages/team.html" class="text-[#FFFFFF] hover:text-[#CBEA7B] transition">Team</a>
@@ -834,38 +835,39 @@
             </nav>
 
             <div
-                class="flex max-lg:flex-col justify-between items-center max-lg:gap-[20px] bg-[#234338] max-lg:p-[20px] py-[16px] max-[1441px]:py-[14px] pr-[30px] max-[1441px]:pr-[26px] pl-[20px] max-[1441px]:pl-[16px] border border-[#2C5446] rounded-[8px]">
+                class="flex max-lg:flex-col justify-between items-center max-lg:gap-[20px] bg-[#234338] max-lg:p-[20px] py-[16px] max-laptop:py-[14px] pr-[30px] max-laptop:pr-[26px] pl-[20px] max-laptop:pl-[16px] border border-[#2C5446] rounded-[8px]">
                 <div class="flex max-lg:flex-col gap-[20px] max-lg:gap-[16px] max-lg:w-full">
                     <div
-                        class="flex max-lg:justify-center items-center gap-[6px] max-[1441px]:gap-[4px] p-[14px] max-[1441px]:p-[12px] border border-[#2C5446] rounded-[6px]">
+                        class="flex max-lg:justify-center items-center gap-[6px] max-laptop:gap-[4px] p-[14px] max-laptop:p-[12px] border border-[#2C5446] rounded-[6px]">
                         <div
-                            class="flex justify-center items-center w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                            class="flex justify-center items-center w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                             <img src="./assets/icons/email.svg" alt="email">
                         </div>
-                        <p class="font-sans font-medium text-[#FFFFFF] max-[1441px]:text-base text-lg leading-[150%]">
+                        <p class="font-sans font-medium text-[#FFFFFF] max-laptop:text-base text-lg leading-[150%]">
                             hello@squareup.com</p>
                     </div>
                     <div
-                        class="flex max-lg:justify-center items-center gap-[6px] max-[1441px]:gap-[4px] p-[14px] max-[1441px]:p-[12px] border border-[#2C5446] rounded-[6px]">
+                        class="flex max-lg:justify-center items-center gap-[6px] max-laptop:gap-[4px] p-[14px] max-laptop:p-[12px] border border-[#2C5446] rounded-[6px]">
                         <div
-                            class="flex justify-center items-center w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                            class="flex justify-center items-center w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                             <img src="./assets/icons/phone.svg" alt="phone">
                         </div>
-                        <p class="font-sans font-medium text-[#FFFFFF] max-[1441px]:text-base text-lg leading-[150%]">
+                        <p class="font-sans font-medium text-[#FFFFFF] max-laptop:text-base text-lg leading-[150%]">
                             +91 91813 23 2309</p>
                     </div>
                     <div
-                        class="flex max-lg:justify-center items-center gap-[6px] max-[1441px]:gap-[4px] p-[14px] max-[1441px]:p-[12px] border border-[#2C5446] rounded-[6px]">
+                        class="flex max-lg:justify-center items-center gap-[6px] max-laptop:gap-[4px] p-[14px] max-laptop:p-[12px] border border-[#2C5446] rounded-[6px]">
                         <div
-                            class="flex justify-center items-center w-[24px] max-[1441px]:w-[20px] h-[24px] max-[1441px]:h-[20px]">
+                            class="flex justify-center items-center w-[24px] max-laptop:w-[20px] h-[24px] max-laptop:h-[20px]">
                             <img src="./assets/icons/address.svg" alt="address">
                         </div>
-                        <p class="font-sans font-medium text-[#FFFFFF] max-[1441px]:text-base text-lg leading-[150%]">
+                        <p class="font-sans font-medium text-[#FFFFFF] max-laptop:text-base text-lg leading-[150%]">
                             Somewhere in the World
                         </p>
                     </div>
                 </div>
-                <p class="font-sans text-[#F2F2F2] text-lg leading-[150%]">© 2023 Nutritionist. All rights reserved.</p>
+                <p class="font-sans text-[#F2F2F2] text-lg leading-[150%] select-none">© 2023 Nutritionist. All rights
+                    reserved.</p>
             </div>
         </div>
     </footer>
